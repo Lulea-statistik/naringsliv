@@ -1,0 +1,760 @@
+{
+  "schemaVersion": 1,
+  "sourceSha256": "79b045caa87867184527907ea28d1b4f505c4b6029322cc9a8b5888f554a03ea",
+  "sourceDimensions": {
+    "freq": {
+      "index": {
+        "A": 0
+      },
+      "labels": {
+        "A": "Annual"
+      }
+    },
+    "indic_sbs": {
+      "index": {
+        "ENT_SRVL_Y3_NR": 0,
+        "ENT_SRVLR_BRTH_Y3_PC": 1
+      },
+      "labels": {
+        "ENT_SRVL_Y3_NR": "Enterprise survivals (3-calendar year survival only) - number",
+        "ENT_SRVLR_BRTH_Y3_PC": "Survival rate - 3 years old enterprise survivals divided by enterprise births three years ago - percentage"
+      }
+    },
+    "nace_r2": {
+      "index": {
+        "B-S_X_O_S94": 0,
+        "B-E": 1,
+        "F": 2,
+        "G": 3,
+        "H": 4,
+        "I": 5,
+        "J": 6,
+        "K_L": 7,
+        "M_N": 8,
+        "P_Q": 9,
+        "R_S_X_S94": 10
+      },
+      "labels": {
+        "B-S_X_O_S94": "Industry, construction and market services (except public administration and defence; compulsory social security; activities of membership organisations)",
+        "B-E": "Industry (except construction)",
+        "F": "Construction",
+        "G": "Wholesale and retail trade; repair of motor vehicles and motorcycles",
+        "H": "Transportation and storage",
+        "I": "Accommodation and food service activities",
+        "J": "Information and communication",
+        "K_L": "Financial and insurance activities; real estate activities",
+        "M_N": "Professional, scientific and technical activities; administrative and support service activities",
+        "P_Q": "Education; human health and social work activities",
+        "R_S_X_S94": "Arts, entertainment and recreation; other service activities; except activities of membership organisations"
+      }
+    },
+    "geo": {
+      "index": {
+        "SE": 0,
+        "SE110": 1,
+        "SE121": 2,
+        "SE122": 3,
+        "SE123": 4,
+        "SE124": 5,
+        "SE125": 6,
+        "SE211": 7,
+        "SE212": 8,
+        "SE213": 9,
+        "SE214": 10,
+        "SE221": 11,
+        "SE224": 12,
+        "SE231": 13,
+        "SE232": 14,
+        "SE311": 15,
+        "SE312": 16,
+        "SE313": 17,
+        "SE321": 18,
+        "SE322": 19,
+        "SE331": 20,
+        "SE332": 21
+      },
+      "labels": {
+        "SE": "Sweden",
+        "SE110": "Stockholms län",
+        "SE121": "Uppsala län",
+        "SE122": "Södermanlands län",
+        "SE123": "Östergötlands län",
+        "SE124": "Örebro län",
+        "SE125": "Västmanlands län",
+        "SE211": "Jönköpings län",
+        "SE212": "Kronobergs län",
+        "SE213": "Kalmar län",
+        "SE214": "Gotlands län",
+        "SE221": "Blekinge län",
+        "SE224": "Skåne län",
+        "SE231": "Hallands län",
+        "SE232": "Västra Götalands län",
+        "SE311": "Värmlands län",
+        "SE312": "Dalarnas län",
+        "SE313": "Gävleborgs län",
+        "SE321": "Västernorrlands län",
+        "SE322": "Jämtlands län",
+        "SE331": "Västerbottens län",
+        "SE332": "Norrbottens län"
+      }
+    },
+    "time": {
+      "index": {
+        "2022": 0,
+        "2023": 1,
+        "2024": 2
+      },
+      "labels": {
+        "2022": "2022",
+        "2023": "2023",
+        "2024": "2024"
+      }
+    }
+  },
+  "sourceUpdated": "2026-11-09T23:00:00+0100",
+  "rateIndicator": "ENT_SRVLR_BRTH_Y3_PC",
+  "countIndicator": "ENT_SRVL_Y3_NR",
+  "coverage": {
+    "years": [
+      2022,
+      2023,
+      2024
+    ],
+    "rateYears": [
+      2024
+    ],
+    "countyCount": 21,
+    "industryCount": 10,
+    "observations": 726,
+    "missingRate": 484,
+    "missingSurvivors": 0,
+    "statusFlags": {},
+    "byYear": {
+      "2022": {
+        "rate": 0,
+        "survivors": 242,
+        "expected": 242
+      },
+      "2023": {
+        "rate": 0,
+        "survivors": 242,
+        "expected": 242
+      },
+      "2024": {
+        "rate": 242,
+        "survivors": 242,
+        "expected": 242
+      }
+    }
+  },
+  "sourceStatusLabels": {},
+  "checks": {
+    "rateReadDirectly": true,
+    "noReconstructedDenominators": true,
+    "dimensionOrderRespected": true,
+    "noMunicipalityValues": true,
+    "earlierYearsExcluded": [],
+    "newCohortsRequireMethodReview": [],
+    "sourceCellsCompared": 1452
+  },
+  "referenceSeries": {
+    "SE": {
+      "B-S_X_O_S94": [
+        {
+          "year": 2022,
+          "cohortYear": 2019,
+          "rate": null,
+          "survivors": 40456,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2023,
+          "cohortYear": 2020,
+          "rate": null,
+          "survivors": 44120,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2024,
+          "cohortYear": 2021,
+          "rate": 58.9,
+          "survivors": 49748,
+          "rateStatus": "",
+          "countStatus": ""
+        }
+      ],
+      "B-E": [
+        {
+          "year": 2022,
+          "cohortYear": 2019,
+          "rate": null,
+          "survivors": 1773,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2023,
+          "cohortYear": 2020,
+          "rate": null,
+          "survivors": 2063,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2024,
+          "cohortYear": 2021,
+          "rate": 49.96,
+          "survivors": 2121,
+          "rateStatus": "",
+          "countStatus": ""
+        }
+      ],
+      "F": [
+        {
+          "year": 2022,
+          "cohortYear": 2019,
+          "rate": null,
+          "survivors": 4426,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2023,
+          "cohortYear": 2020,
+          "rate": null,
+          "survivors": 5144,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2024,
+          "cohortYear": 2021,
+          "rate": 51.52,
+          "survivors": 5805,
+          "rateStatus": "",
+          "countStatus": ""
+        }
+      ],
+      "G": [
+        {
+          "year": 2022,
+          "cohortYear": 2019,
+          "rate": null,
+          "survivors": 4663,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2023,
+          "cohortYear": 2020,
+          "rate": null,
+          "survivors": 5676,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2024,
+          "cohortYear": 2021,
+          "rate": 46.71,
+          "survivors": 5842,
+          "rateStatus": "",
+          "countStatus": ""
+        }
+      ],
+      "H": [
+        {
+          "year": 2022,
+          "cohortYear": 2019,
+          "rate": null,
+          "survivors": 1466,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2023,
+          "cohortYear": 2020,
+          "rate": null,
+          "survivors": 1444,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2024,
+          "cohortYear": 2021,
+          "rate": 49.69,
+          "survivors": 1692,
+          "rateStatus": "",
+          "countStatus": ""
+        }
+      ],
+      "I": [
+        {
+          "year": 2022,
+          "cohortYear": 2019,
+          "rate": null,
+          "survivors": 1641,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2023,
+          "cohortYear": 2020,
+          "rate": null,
+          "survivors": 1597,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2024,
+          "cohortYear": 2021,
+          "rate": 59.7,
+          "survivors": 2064,
+          "rateStatus": "",
+          "countStatus": ""
+        }
+      ],
+      "J": [
+        {
+          "year": 2022,
+          "cohortYear": 2019,
+          "rate": null,
+          "survivors": 3565,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2023,
+          "cohortYear": 2020,
+          "rate": null,
+          "survivors": 3788,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2024,
+          "cohortYear": 2021,
+          "rate": 62.95,
+          "survivors": 4268,
+          "rateStatus": "",
+          "countStatus": ""
+        }
+      ],
+      "K_L": [
+        {
+          "year": 2022,
+          "cohortYear": 2019,
+          "rate": null,
+          "survivors": 3630,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2023,
+          "cohortYear": 2020,
+          "rate": null,
+          "survivors": 3777,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2024,
+          "cohortYear": 2021,
+          "rate": 81.92,
+          "survivors": 5883,
+          "rateStatus": "",
+          "countStatus": ""
+        }
+      ],
+      "M_N": [
+        {
+          "year": 2022,
+          "cohortYear": 2019,
+          "rate": null,
+          "survivors": 11090,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2023,
+          "cohortYear": 2020,
+          "rate": null,
+          "survivors": 12153,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2024,
+          "cohortYear": 2021,
+          "rate": 64.22,
+          "survivors": 13178,
+          "rateStatus": "",
+          "countStatus": ""
+        }
+      ],
+      "P_Q": [
+        {
+          "year": 2022,
+          "cohortYear": 2019,
+          "rate": null,
+          "survivors": 3042,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2023,
+          "cohortYear": 2020,
+          "rate": null,
+          "survivors": 3436,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2024,
+          "cohortYear": 2021,
+          "rate": 61.27,
+          "survivors": 3453,
+          "rateStatus": "",
+          "countStatus": ""
+        }
+      ],
+      "R_S_X_S94": [
+        {
+          "year": 2022,
+          "cohortYear": 2019,
+          "rate": null,
+          "survivors": 5160,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2023,
+          "cohortYear": 2020,
+          "rate": null,
+          "survivors": 5042,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2024,
+          "cohortYear": 2021,
+          "rate": 57.52,
+          "survivors": 5442,
+          "rateStatus": "",
+          "countStatus": ""
+        }
+      ]
+    },
+    "SE332": {
+      "B-S_X_O_S94": [
+        {
+          "year": 2022,
+          "cohortYear": 2019,
+          "rate": null,
+          "survivors": 860,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2023,
+          "cohortYear": 2020,
+          "rate": null,
+          "survivors": 873,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2024,
+          "cohortYear": 2021,
+          "rate": 66.5,
+          "survivors": 931,
+          "rateStatus": "",
+          "countStatus": ""
+        }
+      ],
+      "B-E": [
+        {
+          "year": 2022,
+          "cohortYear": 2019,
+          "rate": null,
+          "survivors": 70,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2023,
+          "cohortYear": 2020,
+          "rate": null,
+          "survivors": 75,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2024,
+          "cohortYear": 2021,
+          "rate": 64.36,
+          "survivors": 65,
+          "rateStatus": "",
+          "countStatus": ""
+        }
+      ],
+      "F": [
+        {
+          "year": 2022,
+          "cohortYear": 2019,
+          "rate": null,
+          "survivors": 122,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2023,
+          "cohortYear": 2020,
+          "rate": null,
+          "survivors": 133,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2024,
+          "cohortYear": 2021,
+          "rate": 72.04,
+          "survivors": 152,
+          "rateStatus": "",
+          "countStatus": ""
+        }
+      ],
+      "G": [
+        {
+          "year": 2022,
+          "cohortYear": 2019,
+          "rate": null,
+          "survivors": 87,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2023,
+          "cohortYear": 2020,
+          "rate": null,
+          "survivors": 92,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2024,
+          "cohortYear": 2021,
+          "rate": 52.0,
+          "survivors": 91,
+          "rateStatus": "",
+          "countStatus": ""
+        }
+      ],
+      "H": [
+        {
+          "year": 2022,
+          "cohortYear": 2019,
+          "rate": null,
+          "survivors": 34,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2023,
+          "cohortYear": 2020,
+          "rate": null,
+          "survivors": 17,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2024,
+          "cohortYear": 2021,
+          "rate": 62.86,
+          "survivors": 22,
+          "rateStatus": "",
+          "countStatus": ""
+        }
+      ],
+      "I": [
+        {
+          "year": 2022,
+          "cohortYear": 2019,
+          "rate": null,
+          "survivors": 31,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2023,
+          "cohortYear": 2020,
+          "rate": null,
+          "survivors": 32,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2024,
+          "cohortYear": 2021,
+          "rate": 63.38,
+          "survivors": 45,
+          "rateStatus": "",
+          "countStatus": ""
+        }
+      ],
+      "J": [
+        {
+          "year": 2022,
+          "cohortYear": 2019,
+          "rate": null,
+          "survivors": 36,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2023,
+          "cohortYear": 2020,
+          "rate": null,
+          "survivors": 43,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2024,
+          "cohortYear": 2021,
+          "rate": 54.43,
+          "survivors": 43,
+          "rateStatus": "",
+          "countStatus": ""
+        }
+      ],
+      "K_L": [
+        {
+          "year": 2022,
+          "cohortYear": 2019,
+          "rate": null,
+          "survivors": 77,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2023,
+          "cohortYear": 2020,
+          "rate": null,
+          "survivors": 64,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2024,
+          "cohortYear": 2021,
+          "rate": 83.08,
+          "survivors": 108,
+          "rateStatus": "",
+          "countStatus": ""
+        }
+      ],
+      "M_N": [
+        {
+          "year": 2022,
+          "cohortYear": 2019,
+          "rate": null,
+          "survivors": 223,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2023,
+          "cohortYear": 2020,
+          "rate": null,
+          "survivors": 248,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2024,
+          "cohortYear": 2021,
+          "rate": 72.75,
+          "survivors": 243,
+          "rateStatus": "",
+          "countStatus": ""
+        }
+      ],
+      "P_Q": [
+        {
+          "year": 2022,
+          "cohortYear": 2019,
+          "rate": null,
+          "survivors": 69,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2023,
+          "cohortYear": 2020,
+          "rate": null,
+          "survivors": 62,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2024,
+          "cohortYear": 2021,
+          "rate": 60.49,
+          "survivors": 49,
+          "rateStatus": "",
+          "countStatus": ""
+        }
+      ],
+      "R_S_X_S94": [
+        {
+          "year": 2022,
+          "cohortYear": 2019,
+          "rate": null,
+          "survivors": 111,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2023,
+          "cohortYear": 2020,
+          "rate": null,
+          "survivors": 107,
+          "rateStatus": "",
+          "countStatus": ""
+        },
+        {
+          "year": 2024,
+          "cohortYear": 2021,
+          "rate": 61.75,
+          "survivors": 113,
+          "rateStatus": "",
+          "countStatus": ""
+        }
+      ]
+    }
+  },
+  "rejectedBolagsverketSource": {
+    "url": "https://www.bolagsverket.se/statistik/ftgstat_oppna.csv",
+    "documentationUrl": "https://bolagsverket.se/download/18.46f4138717c599ee403aac05/1638951733112/beskrivning-av-csv-fil.xlsx",
+    "auditedSha256": "ca3801bf26eaaf727c5ed183f785345499100dfe54fd4c4d81abf1417565a8f2",
+    "auditedLastModified": "2026-12-01T11:15:01Z",
+    "rows": 407295,
+    "containsIndustry": false,
+    "containsCohortFollowUp": false,
+    "events": {
+      "1": "Nyregistrerade",
+      "2": "Alla registrerade",
+      "3": "Avslutade"
+    },
+    "reason": "Företagsformer är inte branscher. Nyregistrerade och avslutade under en period avser inte samma startkohort."
+  },
+  "countReconciliation": {
+    "industryIdentitiesChecked": 66,
+    "industryDifferences": [],
+    "geographicResiduals": [],
+    "note": "Källans totalvärden används även vid restposter; procentsatser summeras eller medelvärdesbildas aldrig."
+  },
+  "dataSha256": "4f223f1c61c0043dd5accaebc64335c2c72d6aaadf51d811e05d790cef40e565"
+}

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#173b61">
+    <meta name="description" content="Jämför företagens överlevnadsgrad efter tre år mellan tio branschgrupper, svenska län och riket. Norrbotten är förvalt. Källa: Eurostat.">
+    <title>Företagens överlevnad – Luleå näringsliv</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="stylesheet" href="assets/styles.css">
+    <link rel="stylesheet" href="assets/survival.css">
+    <script defer src="assets/survival.js"></script>
+  </head>
+  <body class="survival-page">
+    <a class="skip-link" href="#main-content">Hoppa till innehållet</a>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="index.html" aria-label="Luleå näringsliv, startsida">
+          <svg class="brand-mark" viewBox="0 0 36 36" aria-hidden="true"><rect x="3" y="20" width="7" height="13" rx="2"/><rect x="14" y="11" width="7" height="22" rx="2"/><rect x="25" y="3" width="7" height="30" rx="2"/></svg>
+          <span><strong>Luleå</strong><span class="brand-divider" aria-hidden="true">/</span>Näringsliv</span>
+        </a>
+        <nav class="header-nav section-nav" aria-label="Sidnavigation">
+          <a href="index.html">Kvinnor i företagsledningen</a>
+          <a href="overlevnad.html" aria-current="page">Företagens överlevnad</a>
+          <a href="#metod">Om statistiken</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="shell">
+      <section class="intro" aria-labelledby="page-title">
+        <div>
+          <p class="eyebrow">Företagsdynamik</p>
+          <h1 id="page-title">Företagens överlevnad</h1>
+          <p class="intro-text">Andel företag som är aktiva tre år efter start. Jämför branscher i Norrbotten, andra län och riket.</p>
+        </div>
+        <div class="source-stamp"><span class="source-dot" aria-hidden="true"></span><div><strong>Eurostat</strong><span id="source-updated">Hämtar källinformation…</span></div></div>
+      </section>
+      <p class="scope-note"><span class="scope-tag">Län och riket</span> Underlaget saknar kommunvärden. Norrbotten är förvalt och ska inte tolkas som ett värde för Luleå.</p>
+
+      <div id="loading" class="loading-panel" role="status"><span class="spinner" aria-hidden="true"></span><p>Laddar överlevnadsstatistiken…</p></div>
+      <section id="error-panel" class="error-panel" role="alert" hidden>
+        <h2>Statistiken kunde inte laddas</h2>
+        <p id="error-message">Försök ladda om sidan.</p>
+        <button id="retry-button" class="button primary" type="button">Försök igen</button>
+      </section>
+
+      <div id="dashboard" hidden>
+        <section class="filter-panel" aria-labelledby="filters-title">
+          <div class="filter-heading"><h2 id="filters-title">Välj ditt urval</h2><button id="share-button" class="button quiet" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8 12l4-4M7.5 14.5l-1 1a3.5 3.5 0 01-5-5l4-4a3.5 3.5 0 015 0m-1-1l1-1a3.5 3.5 0 015 5l-4 4a3.5 3.5 0 01-5 0" transform="translate(1 0)"/></svg>Kopiera länk till urvalet</button></div>
+          <form id="filters" class="filter-grid">
+            <div class="field"><label for="region-select">Område</label><select id="region-select"></select><span class="field-help">21 län och riket</span></div>
+            <div class="field"><label for="comparison-select">Jämför med</label><select id="comparison-select"></select><span class="field-help">Samma bransch och startår</span></div>
+            <div class="field industry-field"><label for="industry-select">Bransch</label><select id="industry-select"></select><span class="field-help">Tio branschgrupper och totalen</span></div>
+            <div class="field year-field"><label for="year-select">Uppföljningsår</label><select id="year-select"></select><span class="field-help" id="year-help">År med publicerad överlevnadsgrad</span></div>
+          </form>
+          <p id="selection-message" class="selection-message" role="status" aria-live="polite"></p>
+        </section>
+
+        <section class="overview" aria-labelledby="overview-title">
+          <div class="section-heading"><h2 id="overview-title">Norrbottens län</h2><span id="overview-context" class="context-label"></span></div>
+          <div class="cohort-strip" aria-label="Gruppen av företag som följs"><span>Företagen startade <strong id="cohort-start">—</strong></span><span class="cohort-arrow" aria-hidden="true">→</span><span>Aktiva efter tre år <strong id="cohort-end">—</strong></span></div>
+          <div class="kpi-grid">
+            <article class="kpi-card accent"><h3>Överlevnad efter tre år</h3><div id="kpi-rate" class="kpi-number">—</div><p id="kpi-rate-detail"></p><div class="share-track" aria-hidden="true"><span id="kpi-rate-bar"></span></div></article>
+            <article class="kpi-card"><h3>Överlevande företag</h3><div id="kpi-count" class="kpi-number">—</div><p id="kpi-count-detail"></p></article>
+            <article class="kpi-card"><h3 id="kpi-gap-title">Skillnad mot riket</h3><div id="kpi-gap" class="kpi-number">—</div><p id="kpi-gap-detail"></p></article>
+            <article class="kpi-card"><h3>Företagens startår</h3><div id="kpi-cohort" class="kpi-number">—</div><p id="kpi-cohort-detail"></p></article>
+          </div>
+          <p id="quality-note" class="data-note"></p>
+        </section>
+
+        <div class="survival-analysis">
+          <section class="panel industry-panel" aria-labelledby="industry-title">
+            <div class="panel-heading"><div><p class="section-index">01 / Jämför branscher</p><h2 id="industry-title">Vilka företag överlever?</h2><p id="industry-subtitle" class="panel-subtitle"></p></div></div>
+            <div class="chart-toolbar">
+              <div class="legend" aria-label="Diagrammets serier"><span><i class="swatch local" aria-hidden="true"></i><span id="industry-legend-region"></span></span><span id="industry-comparison-legend"><i class="survival-marker" aria-hidden="true"></i><span id="industry-legend-comparison"></span></span></div>
+              <div class="chart-controls"><label for="industry-sort">Ordna efter <select id="industry-sort"><option value="code">Bransch</option><option value="rate">Högst överlevnad</option><option value="gap">Störst skillnad</option></select></label></div>
+            </div>
+            <div class="industry-scale" aria-hidden="true"><span>0 %</span><span>50 %</span><span>100 %</span></div>
+            <div id="industry-bars" class="industry-bars"></div>
+            <p class="chart-help industry-help">Välj en branschrad för att uppdatera nyckeltal och tidsjämförelse. Varje rad kan också väljas med Tab och Enter.</p>
+            <div class="chart-footnote"><span>Tio branschgrupper · skala 0–100 %</span><span>Totalen visas separat i nyckeltalen</span></div>
+          </section>
+
+          <section class="panel cohort-panel" aria-labelledby="trend-title">
+            <div class="panel-heading"><div><p class="section-index">02 / Antal överlevande företag</p><h2 id="trend-title">Olika startår, tre års uppföljning</h2><p id="trend-subtitle" class="panel-subtitle"></p></div></div>
+            <div class="chart-toolbar"><div class="legend" aria-label="Tidsdiagrammets serie"><span><i class="swatch local" aria-hidden="true"></i><span id="trend-legend-region"></span></span></div></div>
+            <div id="trend-stage" class="chart-stage" tabindex="0" role="group" aria-labelledby="trend-title" aria-describedby="trend-help">
+              <svg id="trend-chart" role="img" aria-labelledby="trend-svg-title trend-svg-description"></svg>
+              <div id="trend-tooltip" class="chart-tooltip" aria-hidden="true" hidden></div>
+              <div id="trend-empty" class="chart-empty" hidden>Antal överlevande företag saknas för detta urval.</div>
+            </div>
+            <p id="trend-readout" class="sr-only" role="status" aria-live="polite"></p>
+            <p id="trend-help" class="chart-help">Peka i diagrammet, eller använd vänster/höger pil när diagrammet har fokus.</p>
+            <div class="cohort-explanation"><strong>Olika startår – lika lång uppföljning</strong><p id="cohort-explanation-text"></p></div>
+            <div class="chart-footnote"><span>Antal företag · valt område</span><span>Uppföljningsår på x-axeln</span></div>
+          </section>
+        </div>
+
+        <section class="panel table-panel" aria-labelledby="table-title">
+          <div class="panel-heading table-heading"><div><p class="section-index">03 / Underlag &amp; jämförelse</p><h2 id="table-title">Värden bakom diagrammen</h2></div><button id="csv-button" class="button" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v10m-4-4l4 4 4-4M3 13v4h14v-4"/></svg>Ladda ner CSV</button></div>
+          <div class="table-toolbar"><div class="segmented" role="group" aria-label="Välj tabell"><button id="table-mode-industries" type="button" aria-pressed="true">Branscher</button><button id="table-mode-years" type="button" aria-pressed="false">År för år</button></div><span class="table-unit">Överlevnadsgrad i procent · skillnad i procentenheter</span></div>
+          <p id="table-description" class="table-description"></p>
+          <div class="table-scroll" tabindex="0" role="region" aria-label="Statistiktabell, rulla i sidled vid behov"><table id="data-table"><caption id="table-caption" class="sr-only"></caption><thead id="table-head"></thead><tbody id="table-body"></tbody></table></div>
+          <div class="table-footer"><p id="pagination-label" role="status" aria-live="polite"></p><div class="pagination"><button id="previous-page" class="button compact" type="button">Föregående</button><button id="next-page" class="button compact" type="button">Nästa</button></div></div>
+          <p class="table-note" id="table-note">Ett streck betyder att uppgift saknas. Noll är ett redovisat nollvärde. Källflaggor visas vid berörda värden och följer med i CSV-exporten. Antal och procent är två separat publicerade mått.</p>
+        </section>
+
+        <section id="metod" class="method-section" aria-labelledby="method-title">
+          <details id="method-details"><summary><span><span class="section-index">Källa &amp; metod</span><span id="method-title" class="method-title">Så ska överlevnadsgraden tolkas</span></span><span class="details-plus" aria-hidden="true">+</span></summary>
+            <div class="method-body">
+              <p class="method-lead">Överlevnadsgraden avser andelen företag som är aktiva tre kalenderår efter starten, bland de företag som startade samma år. Sidan visar Eurostats publicerade procentsatser och beräknar inte någon egen nämnare från avrundade värden.</p>
+              <dl class="method-grid">
+                <div><dt>Vad betyder att ett företag överlever?</dt><dd>Ett företag räknas som aktivt om det har omsättning, sysselsättning eller investeringar. Verksamheten kan också överleva genom att en ny juridisk enhet tar över den. Sveriges metadata anger att startkohorter 2017–2021 fortsätter att följas som juridiska enheter för jämförbarhet, även efter den allmänna övergången till företagsenheter.</dd></div>
+                <div><dt>Vilka år jämförs?</dt><dd>Uppföljningsår minus tre ger företagens startår. Företag startade 2021 följs till 2024. Det är tre kalenderår, inte exakt 36 månader för varje företag. Tidsdiagrammet visar antal överlevare från olika startår efter lika lång uppföljning. Ett högre antal kan bero på en större startgrupp och betyder inte automatiskt högre överlevnadsgrad.</dd></div>
+                <div><dt>Vilka branscher och företag ingår?</dt><dd>Marknadsproducerande företag inom NACE Rev. 2 B–S, exklusive offentlig förvaltning (O) och intresseorganisationer (S94). Jordbruk, skogsbruk och fiske (A) ingår inte. De tio branschgrupperna redovisas separat från den publicerade totalen. Branschen för överlevande företag följer klassificeringen vid start.</dd></div>
+                <div><dt>Vilken geografi används?</dt><dd>Län och bransch följer indelningen vid företagens start, även om företaget senare byter län eller verksamhet. Tabellen redovisar svenska län på NUTS 3-nivå samt riket och saknar kommunuppgifter. Norrbotten ger regionalt sammanhang men kan inte användas som ett mått på Luleås överlevnadsgrad.</dd></div>
+                <div><dt>Vilka år finns det procentsatser för?</dt><dd id="method-rate-coverage">Årvalet innehåller endast år med publicerad överlevnadsgrad. Antal överlevande företag kan finnas för fler år. Saknade procentsatser beräknas inte från någon annan källa. Saknade eller sekretessmarkerade värden visas med streck, medan nollvärden behålls. Källflaggor följer respektive mått. Totalen är inte ett oviktat medel av branscherna.</dd></div>
+                <div><dt>Hur hanteras metodförändringar?</dt><dd>Sveriges allmänna företagsdemografi ändrade statistisk enhet och metod från 2022. Överlevnadsseriernas äldre startkohorter hanteras särskilt för jämförbarhet. Sidan visar uppföljningsår från 2022 och använder Eurostats publicerade överlevnadsgrader direkt. Eventuella statusflaggor från Eurostat bevaras för varje observation.</dd></div>
+              </dl>
+              <div class="source-choice"><h3>Varför används inte Bolagsverkets fil för överlevnadsgraden?</h3><p><a href="https://www.bolagsverket.se/statistik/ftgstat_oppna.csv">Bolagsverkets ftgstat_oppna.csv</a> visar registrerade, nyregistrerade och avslutade företag per företagsform och geografi. Den saknar branschuppgifter och uppföljning av samma grupp företag. Företagsformer som AB och enskild firma är inte branscher. Nyregistreringar och avslutade registreringar kan därför inte användas för att beräkna den efterfrågade överlevnadsgraden.</p></div>
+              <div class="source-box"><h3>Källor och bearbetning</h3><p><a id="source-table-link" href="https://ec.europa.eu/eurostat/databrowser/view/bd_hgnace_r/default/table?lang=en">Eurostat: företagens demografi efter bransch och NUTS 3-region</a> · <a id="source-metadata-link" href="https://ec.europa.eu/eurostat/cache/metadata/en/bd_sims.htm">Eurostats definitioner och metadata</a></p><p><a href="https://ec.europa.eu/eurostat/cache/metadata/EN/bd_simsbd21_se.htm">Sveriges metadata och behandlingen av startkohorter</a> · <a href="https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Business_demography_statistics">Eurostat: bransch och region vid företagens start</a></p><p><a href="https://www.tillvaxtanalys.se/statistik/foretagensdemografi/foretagensdemografi/foretagensdemografi2024.129295.html">Tillväxtanalys: Företagens demografi 2024 och svenska metodförändringar</a></p><p id="method-source-dates"></p><p>Källa: Eurostat. Svensk presentation och bearbetning: Luleå-statistik. Eurostat ansvarar inte för bearbetningen. <a href="data/survival.json">Hämta bearbetade data (JSON)</a> · <a href="https://ec.europa.eu/eurostat/help/copyright-notice">Eurostats villkor för återanvändning</a>.</p><p class="source-technical">Tabell <code>bd_hgnace_r</code>. Överlevnadsgrad: <code>ENT_SRVLR_BRTH_Y3_PC</code>. Överlevande företag: <code>ENT_SRVL_Y3_NR</code>. Andelen treåriga företag av hela företagsbeståndet är ett annat mått och används inte här.</p><p id="method-flags"></p></div>
+            </div>
+          </details>
+        </section>
+      </div>
+      <noscript><p class="error-panel">Den här sidan behöver JavaScript för de interaktiva diagrammen. <a href="data/survival.json">Hämta statistiken som JSON</a> eller öppna <a href="https://ec.europa.eu/eurostat/databrowser/view/bd_hgnace_r/default/table?lang=en">källtabellen hos Eurostat</a>.</p></noscript>
+    </main>
+    <footer class="site-footer"><div class="shell"><span>Luleå-statistik · Näringsliv</span><a href="https://github.com/Lulea-statistik/naringsliv">Kod, data och dokumentation på GitHub <span aria-hidden="true">↗</span></a></div></footer>
+  </body>
+</html>
