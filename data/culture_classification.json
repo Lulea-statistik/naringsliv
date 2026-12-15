@@ -1,0 +1,890 @@
+{
+  "schemaVersion": 1,
+  "codeSystem": "SNI2007",
+  "source": {
+    "reportUrl": "https://kreativsektor.se/wp-content/uploads/2025/12/KKB-Malmo-stad-Kreativ-Sektor-20251210.pdf",
+    "workbookUrl": "https://kreativsektor.se/wp-content/uploads/2025/12/tabeller-till-KKB-Malmo-20251210.xlsx",
+    "sha256": "f8da73a45199c9578243a9fa9faaf10d7312a58d7f3bab362c42f798c2600b9d",
+    "reviewDate": "2026-12-15"
+  },
+  "sectors": [
+    {
+      "id": "arkitektur",
+      "label": "Arkitektur",
+      "description": "Arkitektverksamhet.",
+      "codes": [
+        "71110"
+      ]
+    },
+    {
+      "id": "arkiv_kulturarv_museer",
+      "label": "Arkiv, kulturarv och museer",
+      "description": "Arkiv, museer och vård av historiska minnesmärken.",
+      "codes": [
+        "91012",
+        "91020",
+        "91030"
+      ]
+    },
+    {
+      "id": "dataspel",
+      "label": "Dataspel",
+      "description": "Dataspelsutgivning; spelutvecklare utanför kodurvalet behöver granskas separat.",
+      "codes": [
+        "58210"
+      ]
+    },
+    {
+      "id": "design",
+      "label": "Design",
+      "description": "Industri- och produktdesign, grafisk form och inredningsarkitektur.",
+      "codes": [
+        "74101",
+        "74102",
+        "74103"
+      ]
+    },
+    {
+      "id": "film_tv",
+      "label": "Film och tv",
+      "description": "Film- och tv-produktion, efterproduktion, distribution, visning och videouthyrning.",
+      "codes": [
+        "59110",
+        "59120",
+        "59130",
+        "59140",
+        "60200",
+        "77220"
+      ]
+    },
+    {
+      "id": "foto",
+      "label": "Foto",
+      "description": "Porträtt-, reklam- och pressfoto samt fotolaboratorier.",
+      "codes": [
+        "74201",
+        "74202",
+        "74203",
+        "74204"
+      ]
+    },
+    {
+      "id": "konst",
+      "label": "Konst",
+      "description": "Konsthandel och galleriverksamhet.",
+      "codes": [
+        "47783"
+      ]
+    },
+    {
+      "id": "konsthantverk",
+      "label": "Konsthantverk",
+      "description": "Utvalda textil-, glas-, keramik- och smyckesverksamheter.",
+      "codes": [
+        "13100",
+        "13910",
+        "13930",
+        "13950",
+        "23130",
+        "23190",
+        "23410",
+        "23490",
+        "32120",
+        "32130"
+      ]
+    },
+    {
+      "id": "litteratur",
+      "label": "Litteratur",
+      "description": "Böcker, bokhandel, delar av tryckeriledet, översättning och bibliotek.",
+      "codes": [
+        "18122",
+        "18140",
+        "47610",
+        "47913",
+        "58110",
+        "74300",
+        "91011"
+      ]
+    },
+    {
+      "id": "skapande",
+      "label": "Litterärt och konstnärligt skapande",
+      "description": "Litterärt och konstnärligt skapande som även kan överlappa andra kulturuttryck.",
+      "codes": [
+        "90030"
+      ]
+    },
+    {
+      "id": "mode",
+      "label": "Mode",
+      "description": "Kläder, skor och lädervaror inom tillverkning, partihandel och detaljhandel.",
+      "codes": [
+        "13200",
+        "13300",
+        "14110",
+        "14120",
+        "14130",
+        "14140",
+        "14190",
+        "14200",
+        "14310",
+        "14390",
+        "15110",
+        "15120",
+        "15200",
+        "46160",
+        "46420",
+        "47711",
+        "47712",
+        "47713",
+        "47714",
+        "47715",
+        "47721",
+        "47722",
+        "47912"
+      ]
+    },
+    {
+      "id": "musik",
+      "label": "Musik",
+      "description": "Musikinstrument, noter, skivhandel och ljudinspelning.",
+      "codes": [
+        "32200",
+        "47595",
+        "47630",
+        "59200"
+      ]
+    },
+    {
+      "id": "mobler",
+      "label": "Möbler",
+      "description": "Möbler, inredningar och belysning i utvalda tillverknings- och handelsled.",
+      "codes": [
+        "27400",
+        "31011",
+        "31012",
+        "31021",
+        "31022",
+        "31090",
+        "47591",
+        "47592"
+      ]
+    },
+    {
+      "id": "press_radio",
+      "label": "Press och radio",
+      "description": "Tidningar, tidskrifter, grafiska tjänster, nyhetsservice och radio.",
+      "codes": [
+        "18110",
+        "18121",
+        "18130",
+        "18200",
+        "47621",
+        "58131",
+        "58132",
+        "58140",
+        "58190",
+        "60100",
+        "63910"
+      ]
+    },
+    {
+      "id": "reklam_kommunikation",
+      "label": "Reklam och kommunikation",
+      "description": "Reklam, PR, kommunikation, mediebyråer och annonsförsäljning.",
+      "codes": [
+        "70210",
+        "73111",
+        "73112",
+        "73119",
+        "73120"
+      ]
+    },
+    {
+      "id": "scenkonst",
+      "label": "Scenkonst",
+      "description": "Artistisk verksamhet, stödtjänster, scenlokaler samt musik-, dans- och kulturutbildning.",
+      "codes": [
+        "85521",
+        "85522",
+        "90010",
+        "90020",
+        "90040"
+      ]
+    }
+  ],
+  "codes": [
+    {
+      "code": "13100",
+      "label": "Garntillverkning",
+      "sectorId": "konsthantverk",
+      "sourceRow": 4,
+      "reviewNote": ""
+    },
+    {
+      "code": "13200",
+      "label": "Vävnadstillverkning",
+      "sectorId": "mode",
+      "sourceRow": 5,
+      "reviewNote": ""
+    },
+    {
+      "code": "13300",
+      "label": "Blekning, färgning och annan textilberedning",
+      "sectorId": "mode",
+      "sourceRow": 6,
+      "reviewNote": ""
+    },
+    {
+      "code": "13910",
+      "label": "Tillverkning av trikåväv",
+      "sectorId": "konsthantverk",
+      "sourceRow": 7,
+      "reviewNote": ""
+    },
+    {
+      "code": "13930",
+      "label": "Tillverkning av mattor",
+      "sectorId": "konsthantverk",
+      "sourceRow": 8,
+      "reviewNote": ""
+    },
+    {
+      "code": "13950",
+      "label": "Tillverkning av bondad duk",
+      "sectorId": "konsthantverk",
+      "sourceRow": 9,
+      "reviewNote": ""
+    },
+    {
+      "code": "14110",
+      "label": "Tillverkning av läder- och skinnkläder",
+      "sectorId": "mode",
+      "sourceRow": 10,
+      "reviewNote": ""
+    },
+    {
+      "code": "14120",
+      "label": "Tillverkning av arbets-, skydds- och överdragskläder",
+      "sectorId": "mode",
+      "sourceRow": 11,
+      "reviewNote": ""
+    },
+    {
+      "code": "14130",
+      "label": "Tillverkning av andra gång- och ytterkläder",
+      "sectorId": "mode",
+      "sourceRow": 12,
+      "reviewNote": ""
+    },
+    {
+      "code": "14140",
+      "label": "Tillverkning av underkläder, skjortor och blusar",
+      "sectorId": "mode",
+      "sourceRow": 13,
+      "reviewNote": ""
+    },
+    {
+      "code": "14190",
+      "label": "Tillverkning av andra beklädnadsvaror och tillbehör",
+      "sectorId": "mode",
+      "sourceRow": 14,
+      "reviewNote": ""
+    },
+    {
+      "code": "14200",
+      "label": "Tillverkning av pälsvaror",
+      "sectorId": "mode",
+      "sourceRow": 15,
+      "reviewNote": ""
+    },
+    {
+      "code": "14310",
+      "label": "Tillverkning av strumpor",
+      "sectorId": "mode",
+      "sourceRow": 16,
+      "reviewNote": ""
+    },
+    {
+      "code": "14390",
+      "label": "Tillverkning av andra trikåvaror",
+      "sectorId": "mode",
+      "sourceRow": 17,
+      "reviewNote": ""
+    },
+    {
+      "code": "15110",
+      "label": "Garvning och annan läderberedning",
+      "sectorId": "mode",
+      "sourceRow": 18,
+      "reviewNote": ""
+    },
+    {
+      "code": "15120",
+      "label": "Tillverkning av reseffekter, handväskor, sadel- och seldon m. m.",
+      "sectorId": "mode",
+      "sourceRow": 19,
+      "reviewNote": ""
+    },
+    {
+      "code": "15200",
+      "label": "Tillverkning av skodon",
+      "sectorId": "mode",
+      "sourceRow": 20,
+      "reviewNote": ""
+    },
+    {
+      "code": "18110",
+      "label": "Tryckning av dagstidningar",
+      "sectorId": "press_radio",
+      "sourceRow": 21,
+      "reviewNote": ""
+    },
+    {
+      "code": "18121",
+      "label": "Tryckning av tidskrifter",
+      "sectorId": "press_radio",
+      "sourceRow": 22,
+      "reviewNote": ""
+    },
+    {
+      "code": "18122",
+      "label": "Tryckning av böcker och övriga trycksaker",
+      "sectorId": "litteratur",
+      "sourceRow": 23,
+      "reviewNote": ""
+    },
+    {
+      "code": "18130",
+      "label": "Grafiska tjänster före tryckning (prepress/premedia)",
+      "sectorId": "press_radio",
+      "sourceRow": 24,
+      "reviewNote": ""
+    },
+    {
+      "code": "18140",
+      "label": "Bokbindning och andra tjänster i samband med tryckning",
+      "sectorId": "litteratur",
+      "sourceRow": 25,
+      "reviewNote": ""
+    },
+    {
+      "code": "18200",
+      "label": "Reproduktion av inspelningar",
+      "sectorId": "press_radio",
+      "sourceRow": 26,
+      "reviewNote": ""
+    },
+    {
+      "code": "23130",
+      "label": "Tillverkning av buteljer, glasförpackningar och husgeråd av glas",
+      "sectorId": "konsthantverk",
+      "sourceRow": 27,
+      "reviewNote": ""
+    },
+    {
+      "code": "23190",
+      "label": "Tillverkning av andra glasvaror inklusive tekniska glasvaror",
+      "sectorId": "konsthantverk",
+      "sourceRow": 28,
+      "reviewNote": ""
+    },
+    {
+      "code": "23410",
+      "label": "Tillverkning av keramiska hushålls- och prydnadsartiklar",
+      "sectorId": "konsthantverk",
+      "sourceRow": 29,
+      "reviewNote": ""
+    },
+    {
+      "code": "23490",
+      "label": "Tillverkning av andra keramiska produkter",
+      "sectorId": "konsthantverk",
+      "sourceRow": 30,
+      "reviewNote": ""
+    },
+    {
+      "code": "27400",
+      "label": "Tillverkning av belysningsarmatur",
+      "sectorId": "mobler",
+      "sourceRow": 31,
+      "reviewNote": ""
+    },
+    {
+      "code": "31011",
+      "label": "Tillverkning av kontors- och butiksmöbler",
+      "sectorId": "mobler",
+      "sourceRow": 32,
+      "reviewNote": ""
+    },
+    {
+      "code": "31012",
+      "label": "Tillverkning av kontors- och butiksinredningar",
+      "sectorId": "mobler",
+      "sourceRow": 33,
+      "reviewNote": ""
+    },
+    {
+      "code": "31021",
+      "label": "Tillverkning av köksmöbler",
+      "sectorId": "mobler",
+      "sourceRow": 34,
+      "reviewNote": ""
+    },
+    {
+      "code": "31022",
+      "label": "Tillverkning av köksinredningar",
+      "sectorId": "mobler",
+      "sourceRow": 35,
+      "reviewNote": ""
+    },
+    {
+      "code": "31090",
+      "label": "Tillverkning av andra möbler",
+      "sectorId": "mobler",
+      "sourceRow": 36,
+      "reviewNote": ""
+    },
+    {
+      "code": "32120",
+      "label": "Tillverkning av smycken, guld- och silversmedsvaror",
+      "sectorId": "konsthantverk",
+      "sourceRow": 37,
+      "reviewNote": ""
+    },
+    {
+      "code": "32130",
+      "label": "Tillverkning av bijouterier o.d.",
+      "sectorId": "konsthantverk",
+      "sourceRow": 38,
+      "reviewNote": ""
+    },
+    {
+      "code": "32200",
+      "label": "Tillverkning av musikinstrument",
+      "sectorId": "musik",
+      "sourceRow": 39,
+      "reviewNote": ""
+    },
+    {
+      "code": "46160",
+      "label": "Provisionshandel med textilier, kläder, skodon och lädervaror",
+      "sectorId": "mode",
+      "sourceRow": 40,
+      "reviewNote": ""
+    },
+    {
+      "code": "46420",
+      "label": "Partihandel med kläder och skodon",
+      "sectorId": "mode",
+      "sourceRow": 41,
+      "reviewNote": ""
+    },
+    {
+      "code": "47591",
+      "label": "Specialiserad butikshandel med möbler för hemmet",
+      "sectorId": "mobler",
+      "sourceRow": 42,
+      "reviewNote": ""
+    },
+    {
+      "code": "47592",
+      "label": "Specialiserad butikshandel med kontorsmöbler",
+      "sectorId": "mobler",
+      "sourceRow": 43,
+      "reviewNote": ""
+    },
+    {
+      "code": "47595",
+      "label": "Specialiserad butikshandel med musikinstrument och noter",
+      "sectorId": "musik",
+      "sourceRow": 44,
+      "reviewNote": ""
+    },
+    {
+      "code": "47610",
+      "label": "Specialiserad butikshandel med böcker",
+      "sectorId": "litteratur",
+      "sourceRow": 45,
+      "reviewNote": ""
+    },
+    {
+      "code": "47621",
+      "label": "Specialiserad butikshandel med tidningar",
+      "sectorId": "press_radio",
+      "sourceRow": 46,
+      "reviewNote": ""
+    },
+    {
+      "code": "47630",
+      "label": "Specialiserad butikshandel med inspelade och oinspelade band och skivor för musik och bild",
+      "sectorId": "musik",
+      "sourceRow": 47,
+      "reviewNote": "Bolag kan vid manuell granskning fördelas mellan musik och film/tv; bilagans grundkategori är Musik."
+    },
+    {
+      "code": "47711",
+      "label": "Specialiserad butikshandel med herr-, dam- och barnkläder, blandat",
+      "sectorId": "mode",
+      "sourceRow": 48,
+      "reviewNote": ""
+    },
+    {
+      "code": "47712",
+      "label": "Specialiserad butikshandel med herrkläder",
+      "sectorId": "mode",
+      "sourceRow": 49,
+      "reviewNote": ""
+    },
+    {
+      "code": "47713",
+      "label": "Specialiserad butikshandel med damkläder",
+      "sectorId": "mode",
+      "sourceRow": 50,
+      "reviewNote": ""
+    },
+    {
+      "code": "47714",
+      "label": "Specialiserad butikshandel med barnkläder",
+      "sectorId": "mode",
+      "sourceRow": 51,
+      "reviewNote": ""
+    },
+    {
+      "code": "47715",
+      "label": "Specialiserad butikshandel med pälsar",
+      "sectorId": "mode",
+      "sourceRow": 52,
+      "reviewNote": ""
+    },
+    {
+      "code": "47721",
+      "label": "Specialiserad butikshandel med skodon",
+      "sectorId": "mode",
+      "sourceRow": 53,
+      "reviewNote": ""
+    },
+    {
+      "code": "47722",
+      "label": "Specialiserad butikshandel med väskor, reseffekter och lädervaror",
+      "sectorId": "mode",
+      "sourceRow": 54,
+      "reviewNote": ""
+    },
+    {
+      "code": "47783",
+      "label": "Specialiserad butikshandel med konst samt galleriverksamhet",
+      "sectorId": "konst",
+      "sourceRow": 55,
+      "reviewNote": ""
+    },
+    {
+      "code": "47912",
+      "label": "Postorderhandel och detaljhandel på Internet med beklädnadsvaror",
+      "sectorId": "mode",
+      "sourceRow": 56,
+      "reviewNote": ""
+    },
+    {
+      "code": "47913",
+      "label": "Postorderhandel och detaljhandel på Internet med böcker och andra mediavaror",
+      "sectorId": "litteratur",
+      "sourceRow": 57,
+      "reviewNote": ""
+    },
+    {
+      "code": "58110",
+      "label": "Bokutgivning",
+      "sectorId": "litteratur",
+      "sourceRow": 58,
+      "reviewNote": ""
+    },
+    {
+      "code": "58131",
+      "label": "Dagstidningsutgivning",
+      "sectorId": "press_radio",
+      "sourceRow": 59,
+      "reviewNote": ""
+    },
+    {
+      "code": "58132",
+      "label": "Annonstidningsutgivning",
+      "sectorId": "press_radio",
+      "sourceRow": 60,
+      "reviewNote": ""
+    },
+    {
+      "code": "58140",
+      "label": "Utgivning av tidskrifter",
+      "sectorId": "press_radio",
+      "sourceRow": 61,
+      "reviewNote": ""
+    },
+    {
+      "code": "58190",
+      "label": "Annan förlagsverksamhet",
+      "sectorId": "press_radio",
+      "sourceRow": 62,
+      "reviewNote": ""
+    },
+    {
+      "code": "58210",
+      "label": "Utgivning av dataspel",
+      "sectorId": "dataspel",
+      "sourceRow": 63,
+      "reviewNote": "Malmö kompletterade med spelutvecklare från branschunderlag. Denna kod ensam täcker inte hela dataspelsbranschen."
+    },
+    {
+      "code": "59110",
+      "label": "Produktion av film, video och TV-program",
+      "sectorId": "film_tv",
+      "sourceRow": 64,
+      "reviewNote": ""
+    },
+    {
+      "code": "59120",
+      "label": "Efterproduktion av film, video och TV-program",
+      "sectorId": "film_tv",
+      "sourceRow": 65,
+      "reviewNote": ""
+    },
+    {
+      "code": "59130",
+      "label": "Film-, video- och TV-programdistribution",
+      "sectorId": "film_tv",
+      "sourceRow": 66,
+      "reviewNote": ""
+    },
+    {
+      "code": "59140",
+      "label": "Filmvisning",
+      "sectorId": "film_tv",
+      "sourceRow": 67,
+      "reviewNote": ""
+    },
+    {
+      "code": "59200",
+      "label": "Ljudinspelning och fonogramutgivning",
+      "sectorId": "musik",
+      "sourceRow": 68,
+      "reviewNote": ""
+    },
+    {
+      "code": "60100",
+      "label": "Sändning av radioprogram",
+      "sectorId": "press_radio",
+      "sourceRow": 69,
+      "reviewNote": ""
+    },
+    {
+      "code": "60200",
+      "label": "Planering av TV-program och sändningsverksamhet",
+      "sectorId": "film_tv",
+      "sourceRow": 70,
+      "reviewNote": ""
+    },
+    {
+      "code": "63910",
+      "label": "Nyhetsservice",
+      "sectorId": "press_radio",
+      "sourceRow": 71,
+      "reviewNote": ""
+    },
+    {
+      "code": "70210",
+      "label": "PR och kommunikation",
+      "sectorId": "reklam_kommunikation",
+      "sourceRow": 72,
+      "reviewNote": ""
+    },
+    {
+      "code": "71110",
+      "label": "Arkitektverksamhet",
+      "sectorId": "arkitektur",
+      "sourceRow": 73,
+      "reviewNote": ""
+    },
+    {
+      "code": "73111",
+      "label": "Reklambyråverksamhet",
+      "sectorId": "reklam_kommunikation",
+      "sourceRow": 74,
+      "reviewNote": ""
+    },
+    {
+      "code": "73112",
+      "label": "Direktreklamverksamhet",
+      "sectorId": "reklam_kommunikation",
+      "sourceRow": 75,
+      "reviewNote": ""
+    },
+    {
+      "code": "73119",
+      "label": "Övrig reklamverksamhet",
+      "sectorId": "reklam_kommunikation",
+      "sourceRow": 76,
+      "reviewNote": ""
+    },
+    {
+      "code": "73120",
+      "label": "Mediebyråverksamhet och annonsförsäljning",
+      "sectorId": "reklam_kommunikation",
+      "sourceRow": 77,
+      "reviewNote": ""
+    },
+    {
+      "code": "74101",
+      "label": "Industri- och produktdesignverksamhet",
+      "sectorId": "design",
+      "sourceRow": 78,
+      "reviewNote": ""
+    },
+    {
+      "code": "74102",
+      "label": "Grafisk designverksamhet",
+      "sectorId": "design",
+      "sourceRow": 79,
+      "reviewNote": ""
+    },
+    {
+      "code": "74103",
+      "label": "Inredningsarkitektverksamhet",
+      "sectorId": "design",
+      "sourceRow": 80,
+      "reviewNote": ""
+    },
+    {
+      "code": "74201",
+      "label": "Porträttfotoverksamhet",
+      "sectorId": "foto",
+      "sourceRow": 81,
+      "reviewNote": ""
+    },
+    {
+      "code": "74202",
+      "label": "Reklamfotoverksamhet",
+      "sectorId": "foto",
+      "sourceRow": 82,
+      "reviewNote": ""
+    },
+    {
+      "code": "74203",
+      "label": "Press- och övrig fotografverksamhet",
+      "sectorId": "foto",
+      "sourceRow": 83,
+      "reviewNote": ""
+    },
+    {
+      "code": "74204",
+      "label": "Fotolaboratorieverksamhet",
+      "sectorId": "foto",
+      "sourceRow": 84,
+      "reviewNote": ""
+    },
+    {
+      "code": "74300",
+      "label": "Översättning och tolkning",
+      "sectorId": "litteratur",
+      "sourceRow": 85,
+      "reviewNote": "Översättning och tolkning behöver granskas var för sig. Malmö kunde avgränsa aktiebolagen mer än de enskilda firmorna."
+    },
+    {
+      "code": "77220",
+      "label": "Uthyrning av videokassetter och dvd-skivor",
+      "sectorId": "film_tv",
+      "sourceRow": 86,
+      "reviewNote": ""
+    },
+    {
+      "code": "85521",
+      "label": "Kommunala kulturskolans utbildningar",
+      "sectorId": "scenkonst",
+      "sourceRow": 87,
+      "reviewNote": ""
+    },
+    {
+      "code": "85522",
+      "label": "Övrig musik-, dans- och kulturell utbildning",
+      "sectorId": "scenkonst",
+      "sourceRow": 88,
+      "reviewNote": ""
+    },
+    {
+      "code": "90010",
+      "label": "Artistisk verksamhet",
+      "sectorId": "scenkonst",
+      "sourceRow": 89,
+      "reviewNote": "Bred kod med överlapp mellan kulturuttryck, bland annat musik. En verksamhet ska inte räknas flera gånger i sektortotalen."
+    },
+    {
+      "code": "90020",
+      "label": "Stödtjänster till artistisk verksamhet",
+      "sectorId": "scenkonst",
+      "sourceRow": 90,
+      "reviewNote": "Bred kod med överlapp mellan kulturuttryck, bland annat musik. En verksamhet ska inte räknas flera gånger i sektortotalen."
+    },
+    {
+      "code": "90030",
+      "label": "Litterärt och konstnärligt skapande",
+      "sectorId": "skapande",
+      "sourceRow": 91,
+      "reviewNote": "Bred kod med överlapp mellan kulturuttryck, bland annat musik. En verksamhet ska inte räknas flera gånger i sektortotalen."
+    },
+    {
+      "code": "90040",
+      "label": "Drift av teatrar, konserthus o.d.",
+      "sectorId": "scenkonst",
+      "sourceRow": 92,
+      "reviewNote": "Bred kod med överlapp mellan kulturuttryck, bland annat musik. En verksamhet ska inte räknas flera gånger i sektortotalen."
+    },
+    {
+      "code": "91011",
+      "label": "Biblioteksverksamhet",
+      "sectorId": "litteratur",
+      "sourceRow": 93,
+      "reviewNote": ""
+    },
+    {
+      "code": "91012",
+      "label": "Arkivverksamhet",
+      "sectorId": "arkiv_kulturarv_museer",
+      "sourceRow": 94,
+      "reviewNote": ""
+    },
+    {
+      "code": "91020",
+      "label": "Museiverksamhet",
+      "sectorId": "arkiv_kulturarv_museer",
+      "sourceRow": 95,
+      "reviewNote": ""
+    },
+    {
+      "code": "91030",
+      "label": "Vård av historiska minnesmärken och byggnader och liknande sevärdheter",
+      "sectorId": "arkiv_kulturarv_museer",
+      "sourceRow": 96,
+      "reviewNote": ""
+    }
+  ],
+  "additionalReviewCodes": [
+    {
+      "code": "46650",
+      "label": "Partihandel med kontorsmöbler",
+      "sectorId": "design",
+      "sourceRow": 97,
+      "reviewNote": "Malmös tillägg omfattar sju manuellt granskade bolag. Hela koden ska inte automatiskt inkluderas i Luleås urval.",
+      "excludedByDefault": true
+    }
+  ],
+  "methodNotes": {
+    "scope": "De 16 delbranscherna är en inventeringsram. Kodurvalet är inte en fullständig kartläggning av all kulturverksamhet.",
+    "manualReview": "Malmö granskade företag, sekundära SNI-koder och branschunderlag. Översättning/tolkning (74300), musik/filmhandel (47630) och dataspel (58210) kräver särskild bedömning.",
+    "industryAllocation": "Kodlistan visar bilagans grundgruppering. Malmö kunde omklassificera enskilda företag. Företag och koncerner behöver avgränsas så att verksamhet inte dubbelräknas.",
+    "population": "Malmös modell omfattar aktiebolag, enskilda näringsidkare och andra juridiska former. Årsredovisningar används för aktiebolagen; vissa mått för övriga former uppskattas.",
+    "geography": "Malmös aktiebolag utgår från besöksadress med lokal granskning av sätesavvikelser. Enskilda firmor utgår från sätesadress. Detta motsvarar inte automatiskt en summering av SCB:s arbetsställen.",
+    "publicAndNonProfit": "Offentligt ägda bolags omsättning och anställda redovisas separat från Malmös huvudnyckeltal. Föreningar och stiftelser ingår delvis; offentlig och ideell kultur är inte heltäckande.",
+    "codeVersion": "Definitionen avser SNI 2007. Data kodade enligt SNI 2025 kräver en kontrollerad kodnyckel innan de kan jämföras.",
+    "localUse": "Malmös antal, omsättning och schabloner är inte Luleåvärden. Ett lokalt SNI-urval ska beskrivas med den faktiska källans enhet, geografi och täckning."
+  }
+}

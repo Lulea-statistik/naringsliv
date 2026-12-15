@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "tables": {
+    "BNT04": {
+      "url": "https://api.scb.se/OV0104/v1/doris/sv/ssd/NV/NV0109/NV0109O/BNT04",
+      "fetchedAt": "2026-12-15T12:09:41Z",
+      "sha256": "d9a7a824105fe073f39009287789d9eb91b403e916361afa2fb4e09ec0a68d5b",
+      "metadataSha256": "a6e16bc2b95f33185dcdcb06c26bcc2feb30948d9faac7503907b8a8547ce1e1",
+      "querySha256": "5504517249375697732086e2b77af387a0cbde25e0ee56fa940971009b57c51b"
+    },
+    "BNTT01": {
+      "url": "https://api.scb.se/OV0104/v1/doris/sv/ssd/NV/NV0109/NV0109O/BNTT01",
+      "fetchedAt": "2026-12-15T12:09:54Z",
+      "sha256": "df95d6f50af3fbbc190e4aaf09103a12ae54c005c7547139c5db064045cd456c",
+      "metadataSha256": "36ebef15eba08452953b79d22c20d1fb17c2bebaf690ed7d95dde3a75738aeeb",
+      "querySha256": "4f35a6d075e1740a5539b7cc443e9bae5163a1285204fac4434bea51bd5b80c2"
+    }
+  }
+}
