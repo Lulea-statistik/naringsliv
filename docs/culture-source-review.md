@@ -38,3 +38,25 @@ Malmös exakta värden publiceras inte i kultursidans gränssnitt som jämförel
 - Originalbilagans SHA256: `f8da73a45199c9578243a9fa9faaf10d7312a58d7f3bab362c42f798c2600b9d`.
 
 Vid uppdatering ska källversion, kodsystem och eventuella ändringar av urvalet granskas före byte av klassificeringsfil.
+
+## Lokalt SCB-uttag: 30 oktober 2026
+
+Uppgiftslämnaren har bekräftat att varje rad är ett unikt företag och att uttaget avser verksamma företag i Luleå den 30 oktober 2026, med SCB som källa. Filens tre kolumner beskriver endast `Bransch 1`. Därför används formuleringen **första redovisade bransch**. Företagsidentitet, geografisk registerprincip, företagsform och aktivitetsdefinition saknas i filen och har inte kontrollerats oberoende.
+
+Alla 10 550 datarader har kontrollerats. Det finns 531 kända SNI 2025-koder samt 27 företag med kod 00000/Okänd. Upprepade kodrader behålls eftersom de representerar olika företag enligt uppgiftslämnaren. Den lokala aggregeringen publicerar kodfrekvenser, inte den ursprungliga radlistan.
+
+### Övergång mellan klassifikationerna
+
+SCB:s [framåtgående nyckel](https://www.scb.se/contentassets/d43b798da37140999abf883e206d0545/nyckel-sni2007---sni2025.xlsx) och [omvända nyckel](https://www.scb.se/contentassets/d43b798da37140999abf883e206d0545/sni-_2025-sni_2007.xlsx) har granskats var för sig. Båda innehåller identiska 1 404 par mellan 821 SNI 2007-koder och 835 SNI 2025-koder. De innehåller inga fördelningsvikter eller delkodsflaggor. Koder och namn har dessutom jämförts med [SNI 2025-katalogen](https://www.scb.se/globalassets/sni-2025.xlsx).
+
+Samtliga gamla ursprungskoder måste granskas, även de som ligger utanför kultururvalet. Ett oförändrat kodnummer garanterar inte oförändrad verksamhet: 77220 avser exempelvis en bredare uthyrningskod i SNI 2025 än den tidigare videouthyrningen.
+
+De 93 baskoderna når 95 nya koder. Av dessa har 63 koder ursprung enbart inom en av de 16 delbranscherna, två har ursprung enbart inom kulturkodramen men korsar delbranscher och 30 har även ursprung utanför baskoderna. I det lokala uttaget motsvarar detta 790 entydigt branschfördelade företag, 13 ofördelade inom kodramen och 128 med avgränsningsbehov.
+
+**803 är därför antalet företag inom den strikt översatta kodramen.** Det är inte en fullständig företagsinventering, ett skattat totalantal eller ett bevisat minimiantal enligt Malmömetodens företagsgranskning. Exempelvis kräver 74300 fortfarande granskning av översättning kontra tolkning, och spelutvecklare utanför de valda koderna kan saknas.
+
+Att en kod kräver avgränsningsbeslut innebär inte att den är icke-kulturell. De nya klädhandelskoderna 47711 och 47712 omfattar sammanlagt 55 företag i uttaget, men har också ursprung från gamla generella handelsformer. Konsthandel och gallerier, 47692, omfattar sex företag med samma typ av avgränsningsfråga. De redovisas synligt i granskningsgruppen. Bildkonstnärligt skapande tillhör däremot rapportens grupp Litterärt och konstnärligt skapande, inte gruppen Konsthandel/galleriverksamhet.
+
+De 13 ofördelade företagen finns i 18122 (12 företag; Foto/Litteratur) och 13300 (ett företag; Litteratur/Mode). De räknas en gång inom kodramen och fördelas inte med schabloner. Även 27 företag med okänd bransch ligger kvar i nämnaren 10 550.
+
+En oberoende beräkning från originalfilen och båda Excelnycklarna har bekräftat samtliga kategorisummor och antal per delbransch. Den nya ögonblicksbilden kopplas inte till tidsserien för branschnyckeltal: olika populationer och klassifikationer får inte tolkas som företagens tillväxt.

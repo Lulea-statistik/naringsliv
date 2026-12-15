@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-12-15",
+  "originalSha256": "7ffeb93d8e492251405c26642bb2a96ba2c70cf95504cbcd52c2d77d85b97b98",
+  "classificationSha256": "4d12f72ced7d589dd2a14249c1358c8a80deacb90cefbc3e0e1969c865e426be",
+  "officialSources": {
+    "forward": {
+      "file": "scb_sni2007_sni2025.xlsx",
+      "url": "https://www.scb.se/contentassets/d43b798da37140999abf883e206d0545/nyckel-sni2007---sni2025.xlsx",
+      "sheet": "Nycklar SNI 2007-SNI 2025",
+      "sha256": "0ffa3336f577a8381cbc7e1169e46f4fb71b5f8e65944cff4b80a0bbf874f512",
+      "bytes": 60466
+    },
+    "reverse": {
+      "file": "scb_sni2025_sni2007.xlsx",
+      "url": "https://www.scb.se/contentassets/d43b798da37140999abf883e206d0545/sni-_2025-sni_2007.xlsx",
+      "sheet": "Nyckel SNI 2025-SNI 2007",
+      "sha256": "a18eddb4cd2e10c344e69c1a3f7a52d65ac31898e7cebae75dcaea652fa6c63c",
+      "bytes": 62487
+    },
+    "catalog": {
+      "file": "scb_sni2025.xlsx",
+      "url": "https://www.scb.se/globalassets/sni-2025.xlsx",
+      "sheet": "Detaljgrupp (Femsiffer)",
+      "sha256": "4f0dd22c0fb28699d8d648ba83db4c504e02873dab93bba79c984bf48cfad70b",
+      "bytes": 93006
+    }
+  },
+  "independentVerification": {
+    "forwardReversePairsIdentical": true,
+    "pairs": 1404,
+    "codes2007": 821,
+    "codes2025": 835,
+    "originalRows": 10550,
+    "originalCodeGroups": 532
+  },
+  "labelDifferencesBetweenOfficialFiles": [
+    {
+      "code": "46730",
+      "crosswalkLabel": "Partihandel med motorcyklar inklusive reservdelar och tillbehör",
+      "codebookLabel": "Partihandel med motorcyklar, reservdelar och tillbehör till motorcyklar"
+    }
+  ],
+  "labelVariantVerification": {
+    "47642": {
+      "url": "https://snisok.scb.se/47642",
+      "note": "SNI-sök använder utdragets text utan bindestreck; SCB:s Excelkatalog har spel- och leksaker."
+    }
+  },
+  "files": {
+    "counts_sni2025_2026-10-30.json": {
+      "sha256": "f6f8ac69b2798c898ec1326aeea968ccd7c8c3f2e0d654e4f4f753de2fd1a509",
+      "bytes": 61175
+    },
+    "review_reasons.json": {
+      "sha256": "2517ca6586965a0eb79b55fe40145bf4e533fac86316a24d66711dc56dc662b3",
+      "bytes": 6817
+    },
+    "scb_sni2007_sni2025_pairs.json": {
+      "sha256": "4423c206f9074bb3239396d7ca65bee4dbb37b5eb1815678bcec2bc0b5dfbf42",
+      "bytes": 363923
+    },
+    "scb_sni2025_codes.json": {
+      "sha256": "d6e4ecd03a869acffd1f897c582e7175800ca57b3e38e8791716a5988badf072",
+      "bytes": 80547
+    }
+  }
+}

@@ -142,11 +142,37 @@ Importen lagrar `data/survival.json` och `data/survival_validation.json`. Valide
 
 ## Kultur och kreativa branscher
 
-`kultur.html` använder Malmörapportens **16 delbranscher som inventeringsram** och visar publicerade företagsantal och medianrörelsemarginaler från SCB:s branschnyckeltal. Luleå är förvalt. Malmöjämförelsen använder samma SCB-underlag, inte Malmörapportens totalsiffror.
+`kultur.html` använder Malmörapportens **16 delbranscher som inventeringsram**. Sidan visar en lokal företagsinventering från ett tillhandahållet SCB-uttag den **30 oktober 2026** samt ett separat avsnitt med publicerade företagsantal och medianrörelsemarginaler från SCB:s branschnyckeltal 2015–2024. Luleå är förvalt i de historiska urvalen. Malmöjämförelsen använder samma branschnyckeltalsunderlag, inte Malmörapportens totalsiffror.
 
-Sidan skiljer mellan en bred definition av sektorn och de uppgifter som kan visas med öppna data. Den utgör **inte en fullständig företagsinventering enligt Malmömetoden**. Många kulturaktörer saknas i den öppna källans population och många små SNI-grupper saknar publicerade värden.
+Sidan skiljer mellan en bred definition av sektorn och de uppgifter som kan beläggas med respektive källa. Den utgör **inte en fullständig företagsinventering enligt Malmömetoden**. Företagsuttaget har en redovisad bransch per företag och saknar ekonomiska mått. Många kulturaktörer saknas i branschnyckeltalens population och många små SNI-grupper saknar publicerade värden där.
 
-### Avgränsning och datatäckning
+### Luleås företagsuttag 30 oktober 2026
+
+Underlaget innehåller **10 550 företag** enligt uppgiftslämnarens bekräftelse att varje datarad är ett unikt företag. SCB, Luleå, urvalet ”verksamma företag” och referensdatumet är också uppgiftslämnarens källuppgifter. Filen innehåller endast `Bransch 1, kod`, `Bransch 1, kod med punkt` och `Bransch 1`. Unikhet, geografi, företagsform och exakt definition av ”verksam” kan därför inte verifieras internt. Den första redovisade branschen används; sekundära verksamheter kan inte bedömas.
+
+Samtliga **531 kända koder** är kontrollerade mot SCB:s SNI 2025-katalog. **27 företag har okänd bransch** och behålls i nämnaren 10 550. Koder bevaras som text, inklusive inledande nollor. Upprepade kodrader representerar olika företag och dedupliceras inte.
+
+SCB:s båda officiella nycklar mellan SNI 2007 och SNI 2025 innehåller samma **1 404 kodpar**. Alla möjliga ursprung granskas för varje ny kod:
+
+- **803 företag** ligger i koder vars samtliga SNI 2007-ursprung finns i Malmöramens 93 baskoder. Det motsvarar **7,61 procent av företagen i uttaget**, inte en skattning av kultursektorns fullständiga andel.
+- **790** av dessa kan fördelas entydigt mellan de 16 delbranscherna. **13** ligger inom ramen men kan inte fördelas mellan delbranscher: 12 i kod 18122 (foto/litteratur) och 1 i kod 13300 (litteratur/mode).
+- **128 företag** ligger i koder som även har ursprung utanför de 93 baskoderna. De kräver avgränsningsbeslut och läggs inte automatiskt till. Det betyder inte att de saknar kulturanknytning: exempelvis bok- och klädhandel har kopplingar till gamla generella handelsformer. Nyckeln saknar vikter för fördelning.
+- **9 592 företag** ligger i koder utan koppling till de 93 baskoderna, och **27** har okänd bransch. De fyra disjunkta huvudgrupperna summerar till 10 550.
+
+Detta är en spårbar kodöversättning. Den återger inte en företagsvis bedömning av hela sektorn, och 803–931 ska inte presenteras som ett intervall för dess storlek. Företag med kulturverksamhet i en annan SNI-kod kan ligga utanför sökurvalet. Noll entydigt klassade i en delbransch betyder inte att kulturverksamheter saknas. Malmögruppens ”Konst” avser konsthandel/galleriverksamhet, medan bildkonstnärligt skapande ligger i ”Litterärt och konstnärligt skapande”.
+
+Endast aggregerade kodfrekvenser, klassningsunderlag och proveniens lagras under `data/culture_inventory/`. De ursprungliga 10 550 raderna publiceras inte. Originalfilens SHA256 är `7ffeb93d8e492251405c26642bb2a96ba2c70cf95504cbcd52c2d77d85b97b98`. Det bearbetade datapaketet heter `data/culture_inventory_2026.json`.
+
+2026-utdraget påverkas inte av de historiska områdes- och årsväljarna. Det används inte för att beräkna tillväxt från 2024, eftersom källa, företagsomfattning och SNI-version skiljer sig. Uttaget saknar uppgifter om omsättning, anställda, lönsamhet, kön och företagsform.
+
+Klassifikationskällor: [SCB:s SNI-dokumentation och båda kodnycklarna](https://www.scb.se/sni2025), [SNI 2025-katalogen](https://www.scb.se/globalassets/sni-2025.xlsx).
+
+```bash
+python scripts/build_culture_inventory.py
+python scripts/build_culture_inventory.py --validate-only
+```
+
+### Branschnyckeltal 2015–2024: avgränsning och datatäckning
 
 - SCB-underlaget omfattar huvudsakligen aktiebolag och ekonomiska föreningar med minst 10 000 kronor i omsättning, med ytterligare avgränsningar, bortfall och publiceringsregler. Antalen avser juridiska enheter i nyckeltalsunderlaget, inte ett komplett företagsregister eller lokala arbetsställen. Regionen följer SCB:s indelning i BNT04; dess anknytning till säte eller besöksadress är inte verifierad i den granskade dokumentationen.
 - Antal och medianrörelsemarginal visas per exakt SNI-kod. Medianerna summeras eller medelvärdesbildas inte till en delbransch eller en sektortotal.

@@ -34,8 +34,11 @@ jobs:
         run: python scripts/build_survival_data.py --validate-only
       - name: Kontrollera kulturinventeringens underlag
         run: python scripts/build_culture_data.py --validate-only
+      - name: Kontrollera Luleås företagsuttag 2026
+        run: python scripts/build_culture_inventory.py --validate-only
       - name: Kontrollera JavaScript
         run: |
           node --check assets/app.js
           node --check assets/survival.js
           node --check assets/culture.js
+          node --check assets/culture_inventory.js
