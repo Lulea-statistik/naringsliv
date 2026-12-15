@@ -239,7 +239,7 @@
     setFraction("kpi-comparison", comparison.knownCodes, comparison.expectedCodes);
     setText("kpi-comparison-detail", "Samma kodurval och företagsdefinition. Täckningen kan skilja sig.");
     setText("quality-note", "Antalen ovan avser SNI-koder, inte företag. Kodtäckningen mäter inte hur stor andel av kultursektorn som är kartlagd. Skillnader i täckning ska inte tolkas som skillnader i sektorstorlek.");
-    document.title = "Kultur och kreativa branscher – " + regionName + " " + state.year;
+    document.title = "Kultur och kreativa branscher – Luleå näringsliv";
   }
   function coverageRow(known, expected, comparison = false) {
     const row = makeNode("span", "coverage-row");

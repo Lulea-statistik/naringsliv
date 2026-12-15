@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "snapshotDate": "2026-10-30",
+  "originalSha256": "7ffeb93d8e492251405c26642bb2a96ba2c70cf95504cbcd52c2d77d85b97b98",
+  "classificationSha256": "4d12f72ced7d589dd2a14249c1358c8a80deacb90cefbc3e0e1969c865e426be",
+  "sourceFiles": {
+    "counts_sni2025_2026-10-30.json": "f6f8ac69b2798c898ec1326aeea968ccd7c8c3f2e0d654e4f4f753de2fd1a509",
+    "review_reasons.json": "2517ca6586965a0eb79b55fe40145bf4e533fac86316a24d66711dc56dc662b3",
+    "scb_sni2007_sni2025_pairs.json": "4423c206f9074bb3239396d7ca65bee4dbb37b5eb1815678bcec2bc0b5dfbf42",
+    "scb_sni2025_codes.json": "d6e4ecd03a869acffd1f897c582e7175800ca57b3e38e8791716a5988badf072"
+  },
+  "crosswalk": {
+    "pairs": 1404,
+    "codes2007": 821,
+    "codes2025": 835,
+    "forwardAndReverseIdentical": true,
+    "reachableFromBaseCodes": 95
+  },
+  "populationCount": 10550,
+  "codeGroups": 532,
+  "knownCodeGroups": 531,
+  "summary": {
+    "included": 803,
+    "includedAllocated": 790,
+    "includedUnallocated": 13,
+    "review": 128,
+    "outside": 9592,
+    "unclassified": 27
+  },
+  "codeGroupsByStatus": {
+    "included": 46,
+    "included_unallocated": 2,
+    "outside": 458,
+    "review": 25,
+    "unclassified": 1
+  },
+  "sectorTotals": {
+    "arkitektur": 20,
+    "arkiv_kulturarv_museer": 5,
+    "dataspel": 13,
+    "design": 81,
+    "film_tv": 71,
+    "foto": 62,
+    "konst": 0,
+    "konsthantverk": 21,
+    "litteratur": 26,
+    "skapande": 166,
+    "mode": 24,
+    "musik": 25,
+    "mobler": 1,
+    "press_radio": 7,
+    "reklam_kommunikation": 80,
+    "scenkonst": 188
+  },
+  "controls": {
+    "00000": {
+      "code": "00000",
+      "label": "Okänd",
+      "count": 27,
+      "status": "unclassified",
+      "sectorId": null,
+      "candidateSectorIds": [],
+      "reason": "00000 är utdragets markering för okänd bransch. Företagen behålls i populationen och förs inte till någon kulturbransch.",
+      "oldCodes": [],
+      "companyReviewNotes": []
+    },
+    "13300": {
+      "code": "13300",
+      "label": "Blekning, färgning och annan textilberedning",
+      "count": 1,
+      "status": "included_unallocated",
+      "sectorId": null,
+      "candidateSectorIds": [
+        "litteratur",
+        "mode"
+      ],
+      "reason": "Alla inkommande SNI 2007-koder ingår i de 93 baskoderna, men i flera delbranscher. Företagen räknas en gång i totalen och fördelas inte mellan delbranscher.",
+      "oldCodes": [
+        "13300",
+        "18122"
+      ],
+      "companyReviewNotes": []
+    },
+    "18122": {
+      "code": "18122",
+      "label": "Tryckning av böcker och övriga trycksaker",
+      "count": 12,
+      "status": "included_unallocated",
+      "sectorId": null,
+      "candidateSectorIds": [
+        "foto",
+        "litteratur"
+      ],
+      "reason": "Alla inkommande SNI 2007-koder ingår i de 93 baskoderna, men i flera delbranscher. Företagen räknas en gång i totalen och fördelas inte mellan delbranscher.",
+      "oldCodes": [
+        "18122",
+        "74201",
+        "74202",
+        "74203",
+        "74204"
+      ],
+      "companyReviewNotes": []
+    },
+    "47611": {
+      "code": "47611",
+      "label": "Detaljhandel med böcker, utom via internet eller postorder",
+      "count": 1,
+      "status": "review",
+      "sectorId": null,
+      "candidateSectorIds": [
+        "litteratur"
+      ],
+      "reason": "Den nya koden avser bokhandel, men får även ursprung från äldre allmänna torg-, provisions- och annan handel utanför baskoderna. Sakligt kulturell verksamhet kan alltså ligga här trots oentydig historisk kodövergång.",
+      "oldCodes": [
+        "47610",
+        "47890",
+        "47991",
+        "47993",
+        "47999"
+      ],
+      "companyReviewNotes": []
+    },
+    "58210": {
+      "code": "58210",
+      "label": "Utgivning av datorspel",
+      "count": 13,
+      "status": "included",
+      "sectorId": "dataspel",
+      "candidateSectorIds": [
+        "dataspel"
+      ],
+      "reason": "Alla inkommande SNI 2007-koder ingår i samma delbransch i de 93 baskoderna. Kodramen är verifierad; företagen har inte granskats enligt Malmös manuella metod.",
+      "oldCodes": [
+        "58210"
+      ],
+      "companyReviewNotes": [
+        {
+          "sni2007": "58210",
+          "note": "Malmö kompletterade med spelutvecklare från branschunderlag. Denna kod ensam täcker inte hela dataspelsbranschen."
+        }
+      ]
+    },
+    "71110": {
+      "code": "71110",
+      "label": "Arkitektverksamhet",
+      "count": 20,
+      "status": "included",
+      "sectorId": "arkitektur",
+      "candidateSectorIds": [
+        "arkitektur"
+      ],
+      "reason": "Alla inkommande SNI 2007-koder ingår i samma delbransch i de 93 baskoderna. Kodramen är verifierad; företagen har inte granskats enligt Malmös manuella metod.",
+      "oldCodes": [
+        "71110"
+      ],
+      "companyReviewNotes": []
+    },
+    "74200": {
+      "code": "74200",
+      "label": "Fotoverksamhet",
+      "count": 62,
+      "status": "included",
+      "sectorId": "foto",
+      "candidateSectorIds": [
+        "foto"
+      ],
+      "reason": "Alla inkommande SNI 2007-koder ingår i samma delbransch i de 93 baskoderna. Kodramen är verifierad; företagen har inte granskats enligt Malmös manuella metod.",
+      "oldCodes": [
+        "74201",
+        "74202",
+        "74203",
+        "74204"
+      ],
+      "companyReviewNotes": []
+    },
+    "77220": {
+      "code": "77220",
+      "label": "Uthyrning och leasing av andra hushållsartiklar och varor för personligt bruk",
+      "count": 1,
+      "status": "review",
+      "sectorId": null,
+      "candidateSectorIds": [
+        "film_tv"
+      ],
+      "reason": "Kodnumret har bytt innehåll: tidigare videouthyrning (77220) ingår nu med annan uthyrning av hushållsartiklar och personliga varor (77290). Ett oförändrat nummer får inte automatiskt räknas till Film/tv.",
+      "oldCodes": [
+        "77220",
+        "77290"
+      ],
+      "companyReviewNotes": []
+    },
+    "90200": {
+      "code": "90200",
+      "label": "Scenkonst",
+      "count": 142,
+      "status": "included",
+      "sectorId": "scenkonst",
+      "candidateSectorIds": [
+        "scenkonst"
+      ],
+      "reason": "Alla inkommande SNI 2007-koder ingår i samma delbransch i de 93 baskoderna. Kodramen är verifierad; företagen har inte granskats enligt Malmös manuella metod.",
+      "oldCodes": [
+        "90010"
+      ],
+      "companyReviewNotes": [
+        {
+          "sni2007": "90010",
+          "note": "Bred kod med överlapp mellan kulturuttryck, bland annat musik. En verksamhet ska inte räknas flera gånger i sektortotalen."
+        }
+      ]
+    }
+  },
+  "checks": {
+    "aggregateInputOnly": true,
+    "allInputCodesChecked": true,
+    "allInputCountsConserved": true,
+    "allIncomingOldCodesUsed": true,
+    "noAllocationWeights": true,
+    "noDoubleCountingAcrossSectors": true,
+    "unknownIndustryRetained": true
+  },
+  "originalVerification": "Originalets SHA256 sparas som proveniens. --source jämför originalfilens hash och samtliga aggregerade antal; offlinevalideringen verifierar sparade aggregat och officiella kodnycklar.",
+  "dataSha256": "c48290c2623bfa9eb191a78491d82bd025727bd28392cd3375a79d045e54ad22"
+}
