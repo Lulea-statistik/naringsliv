@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#173b61">
+    <meta name="description" content="Följ kvinnors representation bland registrerade vd:ar, styrelseordförande, styrelseledamöter och innehavare. Jämför Luleå med kommuner, län och riket utifrån Bolagsverkets statistik.">
+    <title>Kvinnor i företagsledningen – Luleå näringsliv</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="stylesheet" href="assets/styles.css">
+    <script defer src="assets/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Hoppa till innehållet</a>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="./" aria-label="Luleå näringsliv, startsida">
+          <svg class="brand-mark" viewBox="0 0 36 36" aria-hidden="true"><rect x="3" y="20" width="7" height="13" rx="2"/><rect x="14" y="11" width="7" height="22" rx="2"/><rect x="25" y="3" width="7" height="30" rx="2"/></svg>
+          <span><strong>Luleå</strong><span class="brand-divider" aria-hidden="true">/</span>Näringsliv</span>
+        </a>
+        <nav class="header-nav" aria-label="Sidnavigation">
+          <a href="#dashboard">Statistik</a>
+          <a href="#metod">Om statistiken</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="shell">
+      <section class="intro" aria-labelledby="page-title">
+        <div>
+          <p class="eyebrow">Företagande &amp; jämställdhet</p>
+          <h1 id="page-title">Kvinnor i företagsledningen</h1>
+          <p class="intro-text">Registrerade uppdrag och innehavare. Följ utvecklingen i Luleå och jämför med kommuner, län och riket.</p>
+        </div>
+        <div class="source-stamp"><span class="source-dot" aria-hidden="true"></span><div><strong>Bolagsverket</strong><span id="source-updated">Hämtar källinformation…</span></div></div>
+      </section>
+
+      <div id="loading" class="loading-panel" role="status"><span class="spinner" aria-hidden="true"></span><p>Laddar statistiken…</p></div>
+      <section id="error-panel" class="error-panel" role="alert" hidden>
+        <h2>Statistiken kunde inte laddas</h2>
+        <p id="error-message">Försök ladda om sidan.</p>
+        <button id="retry-button" class="button primary" type="button">Försök igen</button>
+      </section>
+
+      <div id="dashboard" hidden>
+        <section class="filter-panel" aria-labelledby="filters-title">
+          <div class="filter-heading"><h2 id="filters-title">Välj ditt urval</h2><button id="share-button" class="button quiet" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8 12l4-4M7.5 14.5l-1 1a3.5 3.5 0 01-5-5l4-4a3.5 3.5 0 015 0m-1-1l1-1a3.5 3.5 0 015 5l-4 4a3.5 3.5 0 01-5 0" transform="translate(1 0)"/></svg>Kopiera länk till urvalet</button></div>
+          <form id="filters" class="filter-grid">
+            <div class="field"><label for="region-input">Område</label><input id="region-input" type="text" list="region-options" autocomplete="off" spellcheck="false" aria-describedby="region-help" value="Luleå"><span class="field-help" id="region-help">Sök kommun, län eller Riket</span></div>
+            <div class="field"><label for="comparison-input">Jämför med</label><input id="comparison-input" type="text" list="region-options" autocomplete="off" spellcheck="false" aria-describedby="comparison-help" value="Riket"><span class="field-help" id="comparison-help">Samma mått för ett annat område</span></div>
+            <div class="field"><label for="metric-select">Roll</label><select id="metric-select"></select><span class="field-help">Varje roll redovisas separat</span></div>
+            <div class="field year-field"><label for="year-select">Dataår</label><select id="year-select"></select><span class="field-help" id="year-help">Registerläge under året</span></div>
+          </form>
+          <datalist id="region-options"></datalist>
+          <p id="selection-message" class="selection-message" role="status" aria-live="polite"></p>
+        </section>
+
+        <section class="overview" aria-labelledby="overview-title">
+          <div class="section-heading"><h2 id="overview-title">Luleå</h2><span id="overview-context" class="context-label"></span></div>
+          <div class="kpi-grid">
+            <article class="kpi-card accent"><h3>Andel kvinnor</h3><div id="kpi-share" class="kpi-number">—</div><p id="kpi-share-detail"></p><div class="share-track" aria-hidden="true"><span id="kpi-share-bar"></span></div></article>
+            <article class="kpi-card"><h3 id="kpi-count-title">Kvinnor i rollen</h3><div id="kpi-count" class="kpi-number">—</div><p id="kpi-count-detail"></p></article>
+            <article class="kpi-card"><h3 id="kpi-change-title">Förändring över tid</h3><div id="kpi-change" class="kpi-number">—</div><p id="kpi-change-detail"></p></article>
+            <article class="kpi-card"><h3 id="kpi-gap-title">Skillnad mot Riket</h3><div id="kpi-gap" class="kpi-number">—</div><p id="kpi-gap-detail"></p></article>
+          </div>
+          <p class="data-note" id="quality-note"></p>
+        </section>
+
+        <div class="analysis-grid">
+          <section class="panel trend-panel" aria-labelledby="trend-title">
+            <div class="panel-heading"><div><p class="section-index">01 / Utveckling över tid</p><h2 id="trend-title">Andel kvinnor i rollen</h2><p id="trend-subtitle" class="panel-subtitle"></p></div></div>
+            <div class="chart-toolbar">
+              <div id="trend-legend" class="legend" aria-label="Diagrammets serier"><span><i class="swatch local" aria-hidden="true"></i><span id="legend-region"></span></span><span id="comparison-legend"><i class="swatch comparison" aria-hidden="true"></i><span id="legend-comparison"></span></span></div>
+              <div class="chart-controls"><label for="from-year-select">Visa från <select id="from-year-select"></select></label><button id="scale-button" class="button compact" type="button" aria-pressed="false">Fokuserad skala</button></div>
+            </div>
+            <div id="trend-stage" class="chart-stage" tabindex="0" role="group" aria-labelledby="trend-title" aria-describedby="chart-help">
+              <svg id="trend-chart" role="img" aria-labelledby="chart-svg-title chart-svg-description"></svg>
+              <div id="chart-tooltip" class="chart-tooltip" aria-hidden="true" hidden></div>
+              <div id="chart-empty" class="chart-empty" hidden>Inga könsfördelade uppgifter finns för detta urval.</div>
+            </div>
+            <p id="chart-readout" class="sr-only" role="status" aria-live="polite"></p>
+            <p id="chart-help" class="chart-help">Peka i diagrammet, eller fokusera det och använd vänster/höger pil. Alla värden finns i tabellen nedan.</p>
+            <div class="chart-footnote"><span id="trend-range"></span><span>Andel av kvinnor och män med känt kön</span></div>
+          </section>
+
+          <section class="panel roles-panel" aria-labelledby="roles-title">
+            <div class="panel-heading"><div><p class="section-index">02 / Roll för roll</p><h2 id="roles-title">Flera perspektiv</h2><p id="roles-subtitle" class="panel-subtitle"></p></div></div>
+            <div id="role-cards" class="role-cards"></div>
+            <p class="roles-note">Välj en roll för att följa den över tid. Uppdrag i olika roller kan överlappa och ska inte summeras till ett antal företag.</p>
+          </section>
+        </div>
+
+        <section class="panel table-panel" aria-labelledby="table-title">
+          <div class="panel-heading table-heading"><div><p class="section-index">03 / Underlag &amp; jämförelse</p><h2 id="table-title">Värden bakom diagrammen</h2></div><button id="csv-button" class="button" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v10m-4-4l4 4 4-4M3 13v4h14v-4"/></svg>Ladda ner CSV</button></div>
+          <div class="table-toolbar">
+            <div class="segmented" role="group" aria-label="Välj tabell"><button id="table-mode-years" type="button" aria-pressed="true">År för år</button><button id="table-mode-municipalities" type="button" aria-pressed="false">Alla kommuner</button></div>
+            <div id="municipality-controls" class="municipality-controls" hidden><label class="sr-only" for="municipality-search">Sök i kommunjämförelsen</label><input id="municipality-search" type="search" placeholder="Sök kommun…" autocomplete="off"><label for="table-sort"><span class="sr-only">Sortera kommuner efter</span><select id="table-sort"><option value="name">Kommun A–Ö</option><option value="share">Högst andel kvinnor</option><option value="women">Flest kvinnor i rollen</option></select></label></div>
+          </div>
+          <p id="table-description" class="table-description"></p>
+          <div class="table-scroll" tabindex="0" role="region" aria-label="Statistiktabell, rulla i sidled vid behov"><table id="data-table"><caption id="table-caption" class="sr-only"></caption><thead id="table-head"></thead><tbody id="table-body"></tbody></table></div>
+          <div class="table-footer"><p id="pagination-label" role="status" aria-live="polite"></p><div class="pagination"><button id="previous-page" class="button compact" type="button">Föregående</button><button id="next-page" class="button compact" type="button">Nästa</button></div></div>
+          <p class="table-note">”Utan känt kön” omfattar källans kategorier Okänt och Org. Ett streck betyder att en andel inte kan beräknas eller att uppgift saknas. Procentenheter anges som pp.</p>
+        </section>
+
+        <section id="metod" class="method-section" aria-labelledby="method-title">
+          <details id="method-details"><summary><span><span class="section-index">Källa &amp; metod</span><span id="method-title" class="method-title">Så ska statistiken tolkas</span></span><span class="details-plus" aria-hidden="true">+</span></summary>
+            <div class="method-body">
+              <p class="method-lead">Statistiken beskriver registrerade uppdrag och innehavare hos Bolagsverket. Den visar inte ett sammanräknat antal unika kvinnligt ägda eller kvinnligt ledda företag.</p>
+              <dl class="method-grid">
+                <div><dt>Vad räknas?</dt><dd>Varje företrädarroll redovisas för sig. En person kan förekomma i flera företag och roller. Vd-måttet summerar vd (VD) och extern vd (EVD). Ordförande avser OF, styrelseledamot LE och innehavare IN. Vice-roller ingår inte i dessa mått.</dd></div>
+                <div id="method-denominator"><dt>Hur räknas andelen kvinnor?</dt><dd>Antal kvinnor divideras med antal kvinnor plus antal män. Poster med Okänt kön eller Org ingår i det totala antalet registrerade uppdrag, men inte i procentens nämnare. De redovisas separat så att bortfallet går att bedöma.</dd></div>
+                <div><dt>Vilka företagsformer ingår?</dt><dd>Aktiebolag avser företagsform AB, både privata och publika aktiebolag. Det beskriver bolagsformen, inte privat eller offentligt ägande. Specialformer som bankaktiebolag (BAB) och försäkringsaktiebolag (FAB) ingår inte. Enskilda näringsidkare avser endast dem som är registrerade hos Bolagsverket.</dd></div>
+                <div><dt>Vilken geografi används?</dt><dd>Kommun och län avser företagens säte enligt källan. Uppdragen är alltså inte fördelade på lokala arbetsställen. Länstillhörigheten följer källan för respektive år. Riket och länen inkluderar även poster utan angiven kommun, så summan av kommunerna kan avvika från läns- och rikstotalerna.</dd></div>
+                <div><dt>Hur ska åren läsas?</dt><dd id="method-time">Åren avser registerlägen. Det är inte antal nya uppdrag under året. Källans dokumentation anger inte den exakta mättidpunkten för varje historiskt år. Senaste dataåret ska därför inte beskrivas som ett helårsutfall.</dd></div>
+                <div><dt>Vad går inte att beräkna?</dt><dd>Filen saknar branschuppgifter och företagsidentiteter. Det går därför inte att dela upp måtten per bransch eller räkna unika företag med kvinnlig vd eller kvinnlig ordförande utan risk för dubbelräkning.</dd></div>
+              </dl>
+              <div class="source-box"><h3>Källa och återanvändning</h3><p><a id="source-csv-link" href="https://www.bolagsverket.se/statistik/foretradare_historik.csv">Bolagsverkets historiska företrädarstatistik (CSV)</a> · <a id="source-documentation-link" href="https://bolagsverket.se/download/18.46f4138717c599ee403aac07/1638951733337/beskrivning-av-foretradare-csv-fil.xlsx">Bolagsverkets variabelbeskrivning (Excel)</a></p><p id="method-source-dates"></p><p>Källa: Bolagsverket. Bearbetning: Luleå-statistik. Data återanvänds enligt <a id="license-link" href="https://creativecommons.org/licenses/by/2.5/se/">CC BY 2.5 SE</a>. <a href="data/foretradare.json">Hämta bearbetade data (JSON)</a>.</p></div>
+            </div>
+          </details>
+        </section>
+      </div>
+      <noscript><p class="error-panel">Den här sidan behöver JavaScript för de interaktiva diagrammen. <a href="data/foretradare.json">Hämta statistiken som JSON</a> eller <a href="https://www.bolagsverket.se/statistik/foretradare_historik.csv">hämta originalfilen hos Bolagsverket</a>.</p></noscript>
+    </main>
+    <footer class="site-footer"><div class="shell"><span>Luleå-statistik · Näringsliv</span><a href="https://github.com/Lulea-statistik/naringsliv">Kod, data och dokumentation på GitHub <span aria-hidden="true">↗</span></a></div></footer>
+  </body>
+</html>

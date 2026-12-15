@@ -1,0 +1,34 @@
+name: Kontrollera statistik och webbplats
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Hämta koden
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Förbered Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.12'
+      - name: Testa datahanteringen
+        run: python -m unittest discover -s tests -v
+      - name: Kontrollera det publicerade datapaketet
+        run: python scripts/build_data.py --validate-only
+      - name: Kontrollera JavaScript
+        run: node --check assets/app.js

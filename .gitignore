@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.cache/
+tmp/
+artifacts/
+foretradare_historik.csv
+beskrivning-av-foretradare-csv-fil.xlsx
+.DS_Store
