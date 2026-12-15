@@ -1,6 +1,6 @@
 # Näringsliv – statistik för Luleå och Norrbotten
 
-Interaktiv näringslivsstatistik med tre sidor och tydliga källavgränsningar. Företrädarstatistiken och kulturinventeringen har Luleå som förval. Företagens överlevnad redovisas på länsnivå med Norrbotten som förval, eftersom källan inte har kommunuppgifter.
+Interaktiv näringslivsstatistik med tre statistiksidor, en separat metodsida för kultur och tydliga källavgränsningar. Företrädarstatistiken och kulturinventeringen har Luleå som förval. Företagens överlevnad redovisas på länsnivå med Norrbotten som förval, eftersom källan inte har kommunuppgifter.
 
 **Webbplats:** https://lulea-statistik.github.io/naringsliv/
 
@@ -10,7 +10,8 @@ Interaktiv näringslivsstatistik med tre sidor och tydliga källavgränsningar. 
 | --- | --- | --- |
 | [Kvinnor i företagsledningen](https://lulea-statistik.github.io/naringsliv/) | Registrerade företrädarroller, kommuner/län/riket, 2003–2026 | Bolagsverket |
 | [Företagens överlevnad](https://lulea-statistik.github.io/naringsliv/overlevnad.html) | Treårsgrad 2024 och antal överlevare 2022–2024, tio branschgrupper och samtliga län/riket | Eurostat |
-| [Kultur och kreativa branscher](https://lulea-statistik.github.io/naringsliv/kultur.html) | 16 delbranscher enligt Malmörapportens inventeringsram, öppna SCB-värden på detaljerad SNI-nivå och synlig datatäckning | Kreativ Sektor och SCB |
+| [Kultur och kreativa branscher](https://lulea-statistik.github.io/naringsliv/kultur.html) | Företagsuttag 2026 för 16 delbranscher, med granskningsfall undantagna, samt äldre SCB-branschnyckeltal | Kreativ Sektor och SCB |
+| [Kultur – metod och avgränsning](https://lulea-statistik.github.io/naringsliv/kultur-metod.html) | Undantagna koder, klassning, fullständig avstämning av uttaget och källdokumentation | Kreativ Sektor och SCB |
 
 ## Kvinnor i företagsledningen
 
@@ -142,7 +143,7 @@ Importen lagrar `data/survival.json` och `data/survival_validation.json`. Valide
 
 ## Kultur och kreativa branscher
 
-`kultur.html` använder Malmörapportens **16 delbranscher som inventeringsram**. Sidan visar en lokal företagsinventering från ett tillhandahållet SCB-uttag den **30 oktober 2026** samt ett separat avsnitt med publicerade företagsantal och medianrörelsemarginaler från SCB:s branschnyckeltal 2015–2024. Luleå är förvalt i de historiska urvalen. Malmöjämförelsen använder samma branschnyckeltalsunderlag, inte Malmörapportens totalsiffror.
+`kultur.html` använder Malmörapportens **16 delbranscher som inventeringsram**. Sidan visar ett avgränsat urval av **779 företag** från ett tillhandahållet SCB-uttag den **30 oktober 2026**. Granskningsfall, koder som berör flera delbranscher och översättning/tolkning redovisas på `kultur-metod.html` och ingår inte i 2026-statistikens huvudmått, branschdiagram, kodtabell eller CSV-exporter. Ett separat avsnitt på statistiksidan visar publicerade företagsantal och medianrörelsemarginaler från SCB:s branschnyckeltal 2015–2024. Luleå är förvalt i de historiska urvalen. Malmöjämförelsen använder samma branschnyckeltalsunderlag, inte Malmörapportens totalsiffror.
 
 Sidan skiljer mellan en bred definition av sektorn och de uppgifter som kan beläggas med respektive källa. Den utgör **inte en fullständig företagsinventering enligt Malmömetoden**. Företagsuttaget har en redovisad bransch per företag och saknar ekonomiska mått. Många kulturaktörer saknas i branschnyckeltalens population och många små SNI-grupper saknar publicerade värden där.
 
@@ -152,6 +153,16 @@ Underlaget innehåller **10 550 företag** enligt uppgiftslämnarens bekräftels
 
 Samtliga **531 kända koder** är kontrollerade mot SCB:s SNI 2025-katalog. **27 företag har okänd bransch** och behålls i nämnaren 10 550. Koder bevaras som text, inklusive inledande nollor. Upprepade kodrader representerar olika företag och dedupliceras inte.
 
+#### Visningsurvalet på statistiksidan
+
+Huvudstatistiken använder entydigt branschfördelade kodrader (`status: included`), med ett uttryckligt undantag för **74300 – Översättning och tolkning**. Den koden omfattar **11 företag** och har en befintlig metodnot om att översättning och tolkning behöver granskas var för sig. Uttaget saknar uppgifter som möjliggör den avgränsningen. Hela koden hålls därför tills vidare på metodsidan; det innebär inte att samtliga elva företag saknar kulturanknytning.
+
+Visningsurvalet blir **779 företag i 45 observerade SNI-koder**, motsvarande **7,38 procent av samtliga 10 550 företag** (huvudmåttet avrundas till **7,4 procent**). De 16 branschernas antal summerar till 779. Litteratur omfattar 15 visade företag efter att de elva företagen i 74300 undantagits. Sökning och branschval ändrar inte nämnaren.
+
+Metodsidan redovisar **152 undantagna företag i 28 kodgrupper**: 128 i 25 koder som kräver avgränsningsbeslut, 13 i två koder som inte kan placeras i en enda delbransch och 11 i översättning/tolkning. Den innehåller även hela kodfördelningen, ursprunglig klassning och fullständig CSV-export. Datapaketets historiska kodklassning ändras inte av visningsurvalet.
+
+#### Den historiska kodramen
+
 SCB:s båda officiella nycklar mellan SNI 2007 och SNI 2025 innehåller samma **1 404 kodpar**. Alla möjliga ursprung granskas för varje ny kod:
 
 - **803 företag** ligger i koder vars samtliga SNI 2007-ursprung finns i Malmöramens 93 baskoder. Det motsvarar **7,61 procent av företagen i uttaget**, inte en skattning av kultursektorns fullständiga andel.
@@ -159,7 +170,11 @@ SCB:s båda officiella nycklar mellan SNI 2007 och SNI 2025 innehåller samma **
 - **128 företag** ligger i koder som även har ursprung utanför de 93 baskoderna. De kräver avgränsningsbeslut och läggs inte automatiskt till. Det betyder inte att de saknar kulturanknytning: exempelvis bok- och klädhandel har kopplingar till gamla generella handelsformer. Nyckeln saknar vikter för fördelning.
 - **9 592 företag** ligger i koder utan koppling till de 93 baskoderna, och **27** har okänd bransch. De fyra disjunkta huvudgrupperna summerar till 10 550.
 
-Detta är en spårbar kodöversättning. Den återger inte en företagsvis bedömning av hela sektorn, och 803–931 ska inte presenteras som ett intervall för dess storlek. Företag med kulturverksamhet i en annan SNI-kod kan ligga utanför sökurvalet. Noll entydigt klassade i en delbransch betyder inte att kulturverksamheter saknas. Malmögruppens ”Konst” avser konsthandel/galleriverksamhet, medan bildkonstnärligt skapande ligger i ”Litterärt och konstnärligt skapande”.
+Det finns alltså tre olika avgränsningar: **803 inom den översatta kodramen**, **790 entydigt branschfördelade** och **779 i den renodlade statistikvisningen**. Avstämningen efter visningsurvalet är 779 visade + 152 undantagna + 9 592 övriga + 27 okända = 10 550 företag. De undantagna grupperna hålls isär utan dubbelräkning.
+
+Detta är en spårbar kodöversättning och ett dokumenterat visningsurval. Det återger inte en företagsvis bedömning av hela sektorn, och vare sig 779 eller 803 är ett skattat totalantal eller ett bevisat minimiantal för kultursektorn. 803–931 ska inte presenteras som ett intervall för dess storlek. Företag med kulturverksamhet i en annan SNI-kod kan ligga utanför sökurvalet. Noll entydigt klassade i en delbransch betyder inte att kulturverksamheter saknas. Malmögruppens ”Konst” avser konsthandel/galleriverksamhet, medan bildkonstnärligt skapande ligger i ”Litterärt och konstnärligt skapande”.
+
+Övriga noter på branschfördelade koder är inte automatiska uteslutningsgrunder. Noten för dataspelsutgivning (58210, 13 företag) gäller bristande täckning av spelutvecklare utanför kodurvalet. Noterna för skapande och scenkonst (sex koder, 340 företag) varnar för överlapp mellan kulturuttryck; varje företag räknas redan en gång enligt sin redovisade bransch. Dessa företag behålls i statistiken. Ingen kodnot ersätter en granskning av företagens faktiska verksamheter.
 
 Endast aggregerade kodfrekvenser, klassningsunderlag och proveniens lagras under `data/culture_inventory/`. De ursprungliga 10 550 raderna publiceras inte. Originalfilens SHA256 är `7ffeb93d8e492251405c26642bb2a96ba2c70cf95504cbcd52c2d77d85b97b98`. Det bearbetade datapaketet heter `data/culture_inventory_2026.json`.
 
