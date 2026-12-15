@@ -1,0 +1,811 @@
+{
+  "schemaVersion": 1,
+  "sourceSha256": {
+    "BNT04": "d9a7a824105fe073f39009287789d9eb91b403e916361afa2fb4e09ec0a68d5b",
+    "BNTT01": "df95d6f50af3fbbc190e4aaf09103a12ae54c005c7547139c5db064045cd456c"
+  },
+  "metadataSha256": {
+    "BNT04": "a6e16bc2b95f33185dcdcb06c26bcc2feb30948d9faac7503907b8a8547ce1e1",
+    "BNTT01": "36ebef15eba08452953b79d22c20d1fb17c2bebaf690ed7d95dde3a75738aeeb"
+  },
+  "classificationSha256": "4d12f72ced7d589dd2a14249c1358c8a80deacb90cefbc3e0e1969c865e426be",
+  "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "regions": 10,
+  "sectors": 16,
+  "expectedCodes": 93,
+  "sourceCells": 18400,
+  "missingCodesBySource": {
+    "BNT04": [
+      "23490"
+    ],
+    "BNTT01": [
+      "23490"
+    ]
+  },
+  "coverage": {
+    "2580": [
+      {
+        "year": 2015,
+        "companies": null,
+        "knownCompanies": 117,
+        "knownCodes": 14,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2016,
+        "companies": null,
+        "knownCompanies": 131,
+        "knownCodes": 16,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2017,
+        "companies": null,
+        "knownCompanies": 120,
+        "knownCodes": 14,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2018,
+        "companies": null,
+        "knownCompanies": 131,
+        "knownCodes": 16,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2019,
+        "companies": null,
+        "knownCompanies": 153,
+        "knownCodes": 19,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2020,
+        "companies": null,
+        "knownCompanies": 132,
+        "knownCodes": 16,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2021,
+        "companies": null,
+        "knownCompanies": 157,
+        "knownCodes": 18,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2022,
+        "companies": null,
+        "knownCompanies": 164,
+        "knownCodes": 18,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2023,
+        "companies": null,
+        "knownCompanies": 160,
+        "knownCodes": 17,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2024,
+        "companies": null,
+        "knownCompanies": 169,
+        "knownCodes": 18,
+        "expectedCodes": 93
+      }
+    ],
+    "2582": [
+      {
+        "year": 2015,
+        "companies": null,
+        "knownCompanies": 0,
+        "knownCodes": 0,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2016,
+        "companies": null,
+        "knownCompanies": 0,
+        "knownCodes": 0,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2017,
+        "companies": null,
+        "knownCompanies": 0,
+        "knownCodes": 0,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2018,
+        "companies": null,
+        "knownCompanies": 0,
+        "knownCodes": 0,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2019,
+        "companies": null,
+        "knownCompanies": 0,
+        "knownCodes": 0,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2020,
+        "companies": null,
+        "knownCompanies": 0,
+        "knownCodes": 0,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2021,
+        "companies": null,
+        "knownCompanies": 0,
+        "knownCodes": 0,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2022,
+        "companies": null,
+        "knownCompanies": 5,
+        "knownCodes": 1,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2023,
+        "companies": null,
+        "knownCompanies": 0,
+        "knownCodes": 0,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2024,
+        "companies": null,
+        "knownCompanies": 15,
+        "knownCodes": 3,
+        "expectedCodes": 93
+      }
+    ],
+    "1280": [
+      {
+        "year": 2015,
+        "companies": null,
+        "knownCompanies": 1205,
+        "knownCodes": 45,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2016,
+        "companies": null,
+        "knownCompanies": 1271,
+        "knownCodes": 45,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2017,
+        "companies": null,
+        "knownCompanies": 1262,
+        "knownCodes": 41,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2018,
+        "companies": null,
+        "knownCompanies": 1317,
+        "knownCodes": 43,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2019,
+        "companies": null,
+        "knownCompanies": 1363,
+        "knownCodes": 42,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2020,
+        "companies": null,
+        "knownCompanies": 1377,
+        "knownCodes": 41,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2021,
+        "companies": null,
+        "knownCompanies": 1496,
+        "knownCodes": 44,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2022,
+        "companies": null,
+        "knownCompanies": 1647,
+        "knownCodes": 46,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2023,
+        "companies": null,
+        "knownCompanies": 1686,
+        "knownCodes": 43,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2024,
+        "companies": null,
+        "knownCompanies": 1724,
+        "knownCodes": 48,
+        "expectedCodes": 93
+      }
+    ],
+    "0780": [
+      {
+        "year": 2015,
+        "companies": null,
+        "knownCompanies": 146,
+        "knownCodes": 15,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2016,
+        "companies": null,
+        "knownCompanies": 147,
+        "knownCodes": 15,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2017,
+        "companies": null,
+        "knownCompanies": 162,
+        "knownCodes": 17,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2018,
+        "companies": null,
+        "knownCompanies": 170,
+        "knownCodes": 18,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2019,
+        "companies": null,
+        "knownCompanies": 164,
+        "knownCodes": 16,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2020,
+        "companies": null,
+        "knownCompanies": 162,
+        "knownCodes": 18,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2021,
+        "companies": null,
+        "knownCompanies": 177,
+        "knownCodes": 20,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2022,
+        "companies": null,
+        "knownCompanies": 205,
+        "knownCodes": 19,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2023,
+        "companies": null,
+        "knownCompanies": 206,
+        "knownCodes": 17,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2024,
+        "companies": null,
+        "knownCompanies": 216,
+        "knownCodes": 19,
+        "expectedCodes": 93
+      }
+    ],
+    "1488": [
+      {
+        "year": 2015,
+        "companies": null,
+        "knownCompanies": 26,
+        "knownCodes": 3,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2016,
+        "companies": null,
+        "knownCompanies": 48,
+        "knownCodes": 7,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2017,
+        "companies": null,
+        "knownCompanies": 49,
+        "knownCodes": 8,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2018,
+        "companies": null,
+        "knownCompanies": 41,
+        "knownCodes": 6,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2019,
+        "companies": null,
+        "knownCompanies": 47,
+        "knownCodes": 7,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2020,
+        "companies": null,
+        "knownCompanies": 51,
+        "knownCodes": 8,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2021,
+        "companies": null,
+        "knownCompanies": 33,
+        "knownCodes": 4,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2022,
+        "companies": null,
+        "knownCompanies": 62,
+        "knownCodes": 8,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2023,
+        "companies": null,
+        "knownCompanies": 55,
+        "knownCodes": 7,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2024,
+        "companies": null,
+        "knownCompanies": 53,
+        "knownCodes": 6,
+        "expectedCodes": 93
+      }
+    ],
+    "1487": [
+      {
+        "year": 2015,
+        "companies": null,
+        "knownCompanies": 22,
+        "knownCodes": 3,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2016,
+        "companies": null,
+        "knownCompanies": 22,
+        "knownCodes": 3,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2017,
+        "companies": null,
+        "knownCompanies": 16,
+        "knownCodes": 2,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2018,
+        "companies": null,
+        "knownCompanies": 20,
+        "knownCodes": 3,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2019,
+        "companies": null,
+        "knownCompanies": 14,
+        "knownCodes": 2,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2020,
+        "companies": null,
+        "knownCompanies": 13,
+        "knownCodes": 2,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2021,
+        "companies": null,
+        "knownCompanies": 10,
+        "knownCodes": 1,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2022,
+        "companies": null,
+        "knownCompanies": 19,
+        "knownCodes": 2,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2023,
+        "companies": null,
+        "knownCompanies": 18,
+        "knownCodes": 2,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2024,
+        "companies": null,
+        "knownCompanies": 15,
+        "knownCodes": 2,
+        "expectedCodes": 93
+      }
+    ],
+    "2180": [
+      {
+        "year": 2015,
+        "companies": null,
+        "knownCompanies": 139,
+        "knownCodes": 14,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2016,
+        "companies": null,
+        "knownCompanies": 136,
+        "knownCodes": 14,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2017,
+        "companies": null,
+        "knownCompanies": 127,
+        "knownCodes": 13,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2018,
+        "companies": null,
+        "knownCompanies": 151,
+        "knownCodes": 14,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2019,
+        "companies": null,
+        "knownCompanies": 143,
+        "knownCodes": 14,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2020,
+        "companies": null,
+        "knownCompanies": 141,
+        "knownCodes": 14,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2021,
+        "companies": null,
+        "knownCompanies": 143,
+        "knownCodes": 13,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2022,
+        "companies": null,
+        "knownCompanies": 183,
+        "knownCodes": 17,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2023,
+        "companies": null,
+        "knownCompanies": 179,
+        "knownCodes": 15,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2024,
+        "companies": null,
+        "knownCompanies": 193,
+        "knownCodes": 17,
+        "expectedCodes": 93
+      }
+    ],
+    "2281": [
+      {
+        "year": 2015,
+        "companies": null,
+        "knownCompanies": 134,
+        "knownCodes": 15,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2016,
+        "companies": null,
+        "knownCompanies": 141,
+        "knownCodes": 16,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2017,
+        "companies": null,
+        "knownCompanies": 141,
+        "knownCodes": 17,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2018,
+        "companies": null,
+        "knownCompanies": 145,
+        "knownCodes": 16,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2019,
+        "companies": null,
+        "knownCompanies": 150,
+        "knownCodes": 17,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2020,
+        "companies": null,
+        "knownCompanies": 147,
+        "knownCodes": 17,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2021,
+        "companies": null,
+        "knownCompanies": 165,
+        "knownCodes": 19,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2022,
+        "companies": null,
+        "knownCompanies": 205,
+        "knownCodes": 23,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2023,
+        "companies": null,
+        "knownCompanies": 193,
+        "knownCodes": 21,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2024,
+        "companies": null,
+        "knownCompanies": 196,
+        "knownCodes": 20,
+        "expectedCodes": 93
+      }
+    ],
+    "25": [
+      {
+        "year": 2015,
+        "companies": null,
+        "knownCompanies": 343,
+        "knownCodes": 26,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2016,
+        "companies": null,
+        "knownCompanies": 354,
+        "knownCodes": 26,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2017,
+        "companies": null,
+        "knownCompanies": 352,
+        "knownCodes": 26,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2018,
+        "companies": null,
+        "knownCompanies": 361,
+        "knownCodes": 26,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2019,
+        "companies": null,
+        "knownCompanies": 355,
+        "knownCodes": 26,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2020,
+        "companies": null,
+        "knownCompanies": 341,
+        "knownCodes": 27,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2021,
+        "companies": null,
+        "knownCompanies": 377,
+        "knownCodes": 29,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2022,
+        "companies": null,
+        "knownCompanies": 431,
+        "knownCodes": 31,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2023,
+        "companies": null,
+        "knownCompanies": 429,
+        "knownCodes": 31,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2024,
+        "companies": null,
+        "knownCompanies": 464,
+        "knownCodes": 32,
+        "expectedCodes": 93
+      }
+    ],
+    "00": [
+      {
+        "year": 2015,
+        "companies": null,
+        "knownCompanies": 0,
+        "knownCodes": 0,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2016,
+        "companies": null,
+        "knownCompanies": 0,
+        "knownCodes": 0,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2017,
+        "companies": null,
+        "knownCompanies": 0,
+        "knownCodes": 0,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2018,
+        "companies": null,
+        "knownCompanies": 0,
+        "knownCodes": 0,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2019,
+        "companies": null,
+        "knownCompanies": 34902,
+        "knownCodes": 89,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2020,
+        "companies": null,
+        "knownCompanies": 35360,
+        "knownCodes": 84,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2021,
+        "companies": null,
+        "knownCompanies": 37030,
+        "knownCodes": 86,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2022,
+        "companies": null,
+        "knownCompanies": 41656,
+        "knownCodes": 91,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2023,
+        "companies": null,
+        "knownCompanies": 42245,
+        "knownCodes": 89,
+        "expectedCodes": 93
+      },
+      {
+        "year": 2024,
+        "companies": null,
+        "knownCompanies": 43075,
+        "knownCodes": 90,
+        "expectedCodes": 93
+      }
+    ]
+  },
+  "controls": {
+    "71110": {
+      "year": 2024,
+      "companies": 6,
+      "status": "published",
+      "operatingMarginMedian": 9.4,
+      "operatingMarginStatus": "published"
+    },
+    "74102": {
+      "year": 2024,
+      "companies": 10,
+      "status": "published",
+      "operatingMarginMedian": 0.3,
+      "operatingMarginStatus": "published"
+    },
+    "90010": {
+      "year": 2024,
+      "companies": 13,
+      "status": "published",
+      "operatingMarginMedian": 15.4,
+      "operatingMarginStatus": "published"
+    },
+    "90030": {
+      "year": 2024,
+      "companies": 12,
+      "status": "published",
+      "operatingMarginMedian": 6,
+      "operatingMarginStatus": "published"
+    },
+    "58210": {
+      "year": 2024,
+      "companies": null,
+      "status": "suppressed_or_unavailable",
+      "operatingMarginMedian": null,
+      "operatingMarginStatus": "suppressed_or_unavailable"
+    },
+    "91020": {
+      "year": 2024,
+      "companies": null,
+      "status": "suppressed_or_unavailable",
+      "operatingMarginMedian": null,
+      "operatingMarginStatus": "suppressed_or_unavailable"
+    }
+  },
+  "checks": {
+    "uniquePrimaryCodes": true,
+    "missingNotConvertedToZero": true,
+    "mediansNotAggregated": true,
+    "noNationalApportionment": true,
+    "noSuppressedCellReconstruction": true,
+    "rawSnapshotReplay": true
+  },
+  "dataSha256": "f4a92cd5f3052ec0863b895dc216b48e9185545722459b1935f9bf638b74b06d"
+}

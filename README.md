@@ -1,6 +1,6 @@
 # Näringsliv – statistik för Luleå och Norrbotten
 
-Interaktiv näringslivsstatistik med två sidor och tydliga källavgränsningar. Företrädarstatistiken har Luleå som förval. Företagens överlevnad redovisas på länsnivå med Norrbotten som förval, eftersom källan inte har kommunuppgifter.
+Interaktiv näringslivsstatistik med tre sidor och tydliga källavgränsningar. Företrädarstatistiken och kulturinventeringen har Luleå som förval. Företagens överlevnad redovisas på länsnivå med Norrbotten som förval, eftersom källan inte har kommunuppgifter.
 
 **Webbplats:** https://lulea-statistik.github.io/naringsliv/
 
@@ -10,6 +10,7 @@ Interaktiv näringslivsstatistik med två sidor och tydliga källavgränsningar.
 | --- | --- | --- |
 | [Kvinnor i företagsledningen](https://lulea-statistik.github.io/naringsliv/) | Registrerade företrädarroller, kommuner/län/riket, 2003–2026 | Bolagsverket |
 | [Företagens överlevnad](https://lulea-statistik.github.io/naringsliv/overlevnad.html) | Treårsgrad 2024 och antal överlevare 2022–2024, tio branschgrupper och samtliga län/riket | Eurostat |
+| [Kultur och kreativa branscher](https://lulea-statistik.github.io/naringsliv/kultur.html) | 16 delbranscher enligt Malmörapportens inventeringsram, öppna SCB-värden på detaljerad SNI-nivå och synlig datatäckning | Kreativ Sektor och SCB |
 
 ## Kvinnor i företagsledningen
 
@@ -138,3 +139,50 @@ python scripts/build_survival_data.py --validate-only
 ```
 
 Importen lagrar `data/survival.json` och `data/survival_validation.json`. Valideringen kontrollerar bland annat rätt indikator, dimensionernas ordning, noll kontra saknat värde och källans statusflaggor. Alla hämtningar och kontroller görs före ersättning av befintligt underlag. `--validate-only` använder sparade filer utan nätverk. Källans uppdateringsdatum och tidpunkten för importen redovisas separat. Ingen schemalagd datahämtning är aktiverad.
+
+## Kultur och kreativa branscher
+
+`kultur.html` använder Malmörapportens **16 delbranscher som inventeringsram** och visar publicerade företagsantal och medianrörelsemarginaler från SCB:s branschnyckeltal. Luleå är förvalt. Malmöjämförelsen använder samma SCB-underlag, inte Malmörapportens totalsiffror.
+
+Sidan skiljer mellan en bred definition av sektorn och de uppgifter som kan visas med öppna data. Den utgör **inte en fullständig företagsinventering enligt Malmömetoden**. Många kulturaktörer saknas i den öppna källans population och många små SNI-grupper saknar publicerade värden.
+
+### Avgränsning och datatäckning
+
+- SCB-underlaget omfattar huvudsakligen aktiebolag och ekonomiska föreningar med minst 10 000 kronor i omsättning, med ytterligare avgränsningar, bortfall och publiceringsregler. Antalen avser juridiska enheter i nyckeltalsunderlaget, inte ett komplett företagsregister eller lokala arbetsställen. Regionen följer SCB:s indelning i BNT04; dess anknytning till säte eller besöksadress är inte verifierad i den granskade dokumentationen.
+- Antal och medianrörelsemarginal visas per exakt SNI-kod. Medianerna summeras eller medelvärdesbildas inte till en delbransch eller en sektortotal.
+- Saknade eller opublicerade värden visas som saknade. De är inte noll. SNI-kod 23490 saknas helt i den regionala tabellens valmängd och ersätts inte med en bredare näringsgren.
+- Datatäckningen avser hur många av inventeringens koder som har ett publicerat antalsvärde. Den anger inte hur stor andel av kultursektorns företag som täcks.
+- Ofullständiga delsummor används inte som kultursektorns storlek, marknadsandel eller tillväxt. Tidsdiagrammet gäller en vald, exakt SNI-kod och lämnar luckor där data saknas.
+- Serien 2015–2024 och rapportens kodnyckel avser **SNI 2007**. SCB:s nyare årgångar med SNI 2025 kopplas inte ihop med kodlistan utan en särskild granskning av kodövergången.
+
+### Den breda inventeringsramen
+
+De 16 delbranscherna är arkitektur; arkiv, kulturarv och museer; dataspel; design; film och tv; foto; konst; konsthantverk; litteratur; litterärt och konstnärligt skapande; mode; musik; möbler; press och radio; reklam och kommunikation; samt scenkonst.
+
+`data/culture_classification.json` återger **93 unika baskoder** med delbransch och källrad från originalbilagan. Bilagan har även en 94:e kod, 46650 (partihandel med kontorsmöbler), som Malmö använder för sju manuellt granskade företag. Den ligger separat som granskningskod och ingår inte automatiskt i Luleås underlag. Koder för exempelvis dataspel, översättning och tolkning behöver ytterligare företagsgranskning för att motsvara Malmömetoden.
+
+Malmörapporten bygger på företagsuppgifter, årsredovisningar, kompletterande registeruttag och manuell klassificering. Den omfattar fler juridiska former än SCB:s branschnyckeltal och använder delvis uppskattningar. Offentligt ägda bolags anställda och omsättning redovisas separat från rapportens huvudnyckeltal. Ingen nationell schablon eller Malmöandel används för att uppskatta Luleåvärden.
+
+För en fullständig lokal inventering behövs ett företagsunderlag med relevanta SNI-koder, geografisk anknytning, företagsform och ekonomiska uppgifter samt granskning av bland annat sekundära SNI-koder, spelföretag, ideella aktörer och offentlig kultur. Budgetar, besök och deltagare ska hållas åtskilda från företagens omsättning och anställda.
+
+### Källor och granskning
+
+- [Kreativ Sektor: rapporter och statistik](https://kreativsektor.se/rapporter-och-statistik/)
+- [Malmörapporten, december 2025](https://kreativsektor.se/wp-content/uploads/2025/12/KKB-Malmo-stad-Kreativ-Sektor-20251210.pdf)
+- [Malmös tabellbilaga och SNI-koder](https://kreativsektor.se/wp-content/uploads/2025/12/tabeller-till-KKB-Malmo-20251210.xlsx)
+- [SCB: branschnyckeltal och dokumentation](https://www.scb.se/vara-tjanster/oppna-data/branschnyckeltal/)
+- [SCB: regionala branschnyckeltal, SNI 2007](https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__NV__NV0109__NV0109O/BNT04/)
+
+Bearbetning och presentation: Luleå-statistik. Klassifikationsfilen anger originalbilagans kontrollsumma. [Källgranskningen](docs/culture-source-review.md) dokumenterar skillnader mellan rapporttext och bilaga samt numeriska motsägelser som gör att Malmörapportens belopp inte används som jämförelsevärden på sidan.
+
+### Uppdatera kulturunderlaget
+
+```bash
+python scripts/build_culture_data.py --refresh
+python -m unittest discover -s tests -v
+python scripts/build_culture_data.py --validate-only
+```
+
+`--refresh` hämtar samma uttryckliga urval från SCB. Utan flaggan återskapas data från de versionshanterade källfilerna under `data/culture/`. `--validate-only` kontrollerar kontrollsummor och återskapar samtliga observationer utan nätverk eller skrivning.
+
+`data/culture.json` innehåller publicerade värden, saknade observationer, datatäckning och källmetadata. `data/culture_validation.json` innehåller kontroller av urval, klassifikation och beräkningar. Den statiska sidan anropar inte SCB när besökaren öppnar den. En framtida utökning till SNI 2025 eller mikrodata kräver en separat metodkontroll; ingen schemalagd datahämtning är aktiverad.

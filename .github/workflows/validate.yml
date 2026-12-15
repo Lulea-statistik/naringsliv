@@ -32,7 +32,10 @@ jobs:
         run: python scripts/build_data.py --validate-only
       - name: Kontrollera överlevnadsstatistiken
         run: python scripts/build_survival_data.py --validate-only
+      - name: Kontrollera kulturinventeringens underlag
+        run: python scripts/build_culture_data.py --validate-only
       - name: Kontrollera JavaScript
         run: |
           node --check assets/app.js
           node --check assets/survival.js
+          node --check assets/culture.js

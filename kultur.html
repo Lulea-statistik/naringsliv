@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#173b61">
+    <meta name="description" content="Utforska kultur och kreativa branscher i Luleå. En bred inventeringsram från Malmörapporten, med publicerade företagsvärden från SCB och tydlig redovisning av dataluckor.">
+    <title>Kultur och kreativa branscher – Luleå näringsliv</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="stylesheet" href="assets/styles.css">
+    <link rel="stylesheet" href="assets/culture.css">
+    <script defer src="assets/culture.js"></script>
+  </head>
+  <body class="culture-page">
+    <a class="skip-link" href="#main-content">Hoppa till innehållet</a>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="index.html" aria-label="Luleå näringsliv, startsida">
+          <svg class="brand-mark" viewBox="0 0 36 36" aria-hidden="true"><rect x="3" y="20" width="7" height="13" rx="2"/><rect x="14" y="11" width="7" height="22" rx="2"/><rect x="25" y="3" width="7" height="30" rx="2"/></svg>
+          <span><strong>Luleå</strong><span class="brand-divider" aria-hidden="true">/</span>Näringsliv</span>
+        </a>
+        <nav class="header-nav section-nav" aria-label="Sidnavigation">
+          <a href="index.html">Kvinnor i företagsledningen</a>
+          <a href="overlevnad.html">Företagens överlevnad</a>
+          <a href="kultur.html" aria-current="page">Kultur och kreativa branscher</a>
+          <a href="#metod">Om statistiken</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="shell">
+      <section class="intro" aria-labelledby="page-title">
+        <div>
+          <p class="eyebrow">Kulturens bredd i näringslivet</p>
+          <h1 id="page-title">Kultur och kreativa branscher</h1>
+          <p class="intro-text">Från scenkonst och litteratur till arkitektur, dataspel, mode och möbler. Utforska Luleå med Malmörapportens breda branschindelning som inventeringsram.</p>
+        </div>
+        <div class="source-stamp"><span class="source-dot" aria-hidden="true"></span><div><strong>SCB · Kreativ Sektor</strong><span id="source-updated">Hämtar källinformation…</span></div></div>
+      </section>
+
+      <aside class="scope-banner" aria-labelledby="scope-title">
+        <div class="scope-symbol" aria-hidden="true">i</div>
+        <div><h2 id="scope-title">En bred branschram med ett begränsat öppet underlag</h2><p>Företagsvärdena gäller huvudsakligen aktiebolag och ekonomiska föreningar med minst 10&nbsp;000 kronor i omsättning i SCB:s underlag. Många små branscher saknar publicerade värden. Det betyder inte att verksamheter saknas. En fullständig inventering behöver även uppgifter om enskilda firmor, ideella föreningar och offentlig kultur.</p><a href="#metod">Läs om avgränsningen och vad som behöver kompletteras</a></div>
+      </aside>
+
+      <div id="loading" class="loading-panel" role="status"><span class="spinner" aria-hidden="true"></span><p>Laddar branschramen och publicerade företagsvärden…</p></div>
+      <section id="error-panel" class="error-panel" role="alert" hidden><h2>Underlaget kunde inte laddas</h2><p id="error-message">Försök ladda om sidan.</p><button id="retry-button" class="button primary" type="button">Försök igen</button></section>
+
+      <div id="dashboard" hidden>
+        <section class="filter-panel" aria-labelledby="filters-title">
+          <div class="filter-heading"><h2 id="filters-title">Välj ditt urval</h2><button id="share-button" class="button quiet" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8 12l4-4M7.5 14.5l-1 1a3.5 3.5 0 01-5-5l4-4a3.5 3.5 0 015 0m-1-1l1-1a3.5 3.5 0 015 5l-4 4a3.5 3.5 0 01-5 0" transform="translate(1 0)"/></svg>Kopiera länk till urvalet</button></div>
+          <form id="filters" class="filter-grid">
+            <div class="field"><label for="region-select">Område</label><select id="region-select"></select><span class="field-help">Luleå är förvalt</span></div>
+            <div class="field"><label for="comparison-select">Jämför med</label><select id="comparison-select"></select><span class="field-help">Samma SCB-underlag i båda områdena</span></div>
+            <div class="field"><label for="sector-select">Delbransch</label><select id="sector-select"></select><span class="field-help">Bred indelning i 16 delbranscher</span></div>
+            <div class="field"><label for="year-select">År</label><select id="year-select"></select><span class="field-help">SNI 2007</span></div>
+          </form>
+          <p id="selection-message" class="selection-message" role="status" aria-live="polite"></p>
+        </section>
+
+        <section class="overview" aria-labelledby="overview-title">
+          <div class="section-heading"><h2 id="overview-title">Luleå</h2><span id="overview-context" class="context-label"></span></div>
+          <div class="kpi-grid">
+            <article class="kpi-card accent"><h3>Publicerade antalsvärden</h3><div id="kpi-coverage" class="kpi-number">—</div><p id="kpi-coverage-detail"></p><div class="share-track" aria-hidden="true"><span id="kpi-coverage-bar"></span></div></article>
+            <article class="kpi-card"><h3>SNI-koder utan antalsvärde</h3><div id="kpi-missing" class="kpi-number">—</div><p id="kpi-missing-detail"></p></article>
+            <article class="kpi-card"><h3>Delbranscher i urvalet</h3><div id="kpi-sectors" class="kpi-number">—</div><p id="kpi-sectors-detail"></p></article>
+            <article class="kpi-card"><h3 id="kpi-comparison-title">Jämförelseområdets täckning</h3><div id="kpi-comparison" class="kpi-number">—</div><p id="kpi-comparison-detail"></p></article>
+          </div>
+          <p id="quality-note" class="data-note">Täckningen avser SNI-koder med publicerade antalsvärden, inte andelen kulturföretag som har kartlagts.</p>
+        </section>
+
+        <section class="panel breadth-panel" aria-labelledby="breadth-title">
+          <div class="panel-heading"><div><p class="section-index">01 / Sektorns bredd</p><h2 id="breadth-title">Sexton delar av kultur och kreativitet</h2><p class="panel-subtitle">Välj ett kort för att avgränsa tabellen och tidsdiagrammet. Staplarna visar datatäckning, inte branschernas storlek.</p></div><button id="all-sectors-button" class="button compact" type="button">Visa alla delbranscher</button></div>
+          <div class="breadth-toolbar"><div class="legend" aria-label="Områden i täckningsvisningen"><span><i class="swatch local" aria-hidden="true"></i><span id="breadth-region"></span></span><span id="breadth-comparison-legend"><i class="swatch comparison" aria-hidden="true"></i><span id="breadth-comparison"></span></span></div><span class="breadth-unit">Koder med publicerat antal / samtliga koder</span></div>
+          <div id="sector-cards" class="sector-grid"></div>
+          <div class="chart-footnote"><span id="classification-summary">16 delbranscher · 93 baskoder i SNI 2007</span><button id="classification-csv-button" class="button compact" type="button">Hämta SNI-lista</button></div>
+        </section>
+
+        <section class="panel table-panel" aria-labelledby="table-title">
+          <div class="panel-heading table-heading"><div><p class="section-index">02 / Publicerade branschvärden</p><h2 id="table-title">Företag och rörelsemarginal per SNI-kod</h2><p class="panel-subtitle">Antal avser företag i SCB:s underlag. Rörelsemarginalen visas som median för företagen inom respektive SNI-kod.</p></div><button id="csv-button" class="button" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v10m-4-4l4 4 4-4M3 13v4h14v-4"/></svg>Ladda ner CSV</button></div>
+          <div class="culture-table-controls">
+            <div class="field code-search"><label for="code-search">Sök SNI-kod, bransch eller delbransch</label><input id="code-search" type="search" placeholder="Exempel: arkitektur eller 71.110" autocomplete="off"></div>
+            <div class="field visibility-field"><label for="publication-select">Visa kodrader</label><select id="publication-select"><option value="published">Med publicerat antal i valt område</option><option value="all">Alla koder i urvalet</option><option value="missing">Utan publicerat antal i valt område</option></select></div>
+          </div>
+          <p id="table-description" class="table-description"></p>
+          <div class="table-scroll" tabindex="0" role="region" aria-label="Branschtabell, rulla i sidled vid behov"><table id="data-table"><caption id="table-caption" class="sr-only"></caption><thead id="table-head"></thead><tbody id="table-body"></tbody></table></div>
+          <div class="table-footer"><p id="pagination-label" role="status" aria-live="polite"></p><div class="pagination"><button id="previous-page" class="button compact" type="button">Föregående</button><button id="next-page" class="button compact" type="button">Nästa</button></div></div>
+          <p class="table-note">Ett streck betyder att värdet inte är publicerat; det är aldrig en uppskattad nolla. SNI-koderna överlappar inte i denna kodlista, men det öppna underlaget är ofullständigt. Därför visas ingen totalsumma eller sammanvägd lönsamhet för kultursektorn.</p>
+        </section>
+
+        <section class="panel code-panel" aria-labelledby="detail-title">
+          <div class="panel-heading"><div><p class="section-index">03 / Följ en SNI-kod</p><h2 id="detail-title">Ett avgränsat branschunderlag över tid</h2><p id="detail-subtitle" class="panel-subtitle"></p></div><button id="series-csv-button" class="button compact" type="button">Tidsserie som CSV</button></div>
+          <div class="detail-controls">
+            <div class="field detail-code-field"><label for="detail-code-select">SNI-kod i tidsdiagrammet</label><select id="detail-code-select"></select></div>
+            <div class="field"><label for="metric-select">Mått</label><select id="metric-select"><option value="companies">Företag i SCB:s underlag</option><option value="margin">Rörelsemarginal, median (%)</option></select></div>
+            <label class="comparison-toggle"><input id="show-comparison" type="checkbox"><span>Visa jämförelseområdet i diagrammet</span></label>
+          </div>
+          <div class="chart-toolbar"><div class="legend" aria-label="Tidsdiagrammets serier"><span><i class="swatch local" aria-hidden="true"></i><span id="trend-region"></span></span><span id="trend-comparison-legend" hidden><i class="swatch comparison" aria-hidden="true"></i><span id="trend-comparison"></span></span></div><span id="trend-current" class="trend-current"></span></div>
+          <div id="trend-stage" class="chart-stage" tabindex="0" role="group" aria-labelledby="detail-title" aria-describedby="trend-help"><svg id="trend-chart" role="img" aria-labelledby="trend-svg-title trend-svg-description"></svg><div id="trend-tooltip" class="chart-tooltip" aria-hidden="true" hidden></div><div id="trend-empty" class="chart-empty" hidden>Inga värden är publicerade för detta urval.</div></div>
+          <p id="trend-readout" class="sr-only" role="status" aria-live="polite"></p>
+          <p id="trend-help" class="chart-help">Peka i diagrammet, eller använd vänster/höger pil när diagrammet har fokus. Linjen bryts där uppgifter saknas.</p>
+          <div id="code-review-note" class="code-review-note" hidden></div>
+          <p class="trend-method-note">Detta är publicerade branschunderlag för olika år. Bortfall och publiceringsvillkor kan påverka vilka företag som ingår. Serien följer inte samma företag över tid och är inget mått på överlevnad eller på hela kultursektorns tillväxt.</p>
+          <div class="chart-footnote"><span id="trend-footnote-code"></span><span id="trend-footnote-unit"></span></div>
+        </section>
+
+        <section class="panel completion-panel" aria-labelledby="completion-title">
+          <div class="panel-heading"><div><p class="section-index">04 / Mot en fullständig inventering</p><h2 id="completion-title">Det som behöver läggas till</h2><p class="panel-subtitle">Malmörapportens företagsgranskning går längre än en summering av publicerade SNI-värden. Följande delar behövs för att kartlägga den lokala sektorn.</p></div></div>
+          <div class="completion-grid">
+            <article><span class="completion-number" aria-hidden="true">01</span><h3>Enskilda företagare och ideell kultur</h3><p>Enskilda firmor, föreningar, stiftelser och andra organisationsformer behöver egna underlag. Särskilt skapande och scenkonst kan annars bli svagt representerade.</p></article>
+            <article><span class="completion-number" aria-hidden="true">02</span><h3>Lokala arbetsställen och offentlig kultur</h3><p>Bibliotek, kulturskola, museer och andra kulturverksamheter behöver kartläggas lokalt. Företagsstatistik fångar inte automatiskt verksamhet vars huvudorganisation finns på annan ort.</p></article>
+            <article><span class="completion-number" aria-hidden="true">03</span><h3>Företag som branschkoderna missar</h3><p>Granska sekundära SNI-koder och verksamhetsbeskrivningar, bland annat för spelutveckling. Vissa breda koder kräver att kulturverksamheten avgränsas från annan verksamhet.</p></article>
+            <article><span class="completion-number" aria-hidden="true">04</span><h3>Arbetstillfällen och ekonomisk omfattning</h3><p>Omsättning, anställda och förädlingsvärde behöver jämförbara lokala uppgifter. Medianer kan inte räknas om till totalsummor. Budget, bidrag och omsättning ska hållas isär.</p></article>
+          </div>
+        </section>
+
+        <section id="metod" class="method-section" aria-labelledby="method-title">
+          <details id="method-details"><summary><span><span class="section-index">Källa &amp; metod</span><span id="method-title" class="method-title">Så ska inventeringen läsas</span></span><span class="details-plus" aria-hidden="true">+</span></summary>
+            <div class="method-body">
+              <p class="method-lead">Sidan kombinerar Malmörapportens breda branschram med SCB:s öppna företagsvärden. Den beskriver vad som kan beläggas med dessa källor och var uppgifter saknas. Det är ett underlag för en lokal inventering, inte en återskapad företagsgranskning enligt Malmömetoden.</p>
+              <dl class="method-grid">
+                <div><dt>Vilka företag beskriver SCB-värdena?</dt><dd>Branschnyckeltalen omfattar huvudsakligen aktiebolag och ekonomiska föreningar med minst 10&nbsp;000 kronor i omsättning och tillgängliga räkenskaper som kan användas i beräkningen. Antalet företag hör till nyckeltalens beräkningsunderlag. Huvudbranschen styr SNI-indelningen. Enskilda firmor ingår inte. SCB:s aktuella definitionsblad nämner också vissa större stiftelser; exakt motsvarande omfattning för äldre år är inte verifierad.</dd></div>
+                <div><dt>Vad betyder ett saknat värde?</dt><dd>SCB:s markering kan avse en uppgift som är otillgänglig, för osäker eller borttagen av sekretesskäl. Även en kod som saknas i källtabellen visas utan värde. Sidan räknar inte om saknade uppgifter till noll och visar ingen sektorstorlek från de koder som råkar ha publicerade värden.</dd></div>
+                <div><dt>Hur används Malmörapporten?</dt><dd>De 16 delbranscherna följer rapportens inventeringsram. Excelbilagan innehåller 93 baskoder i SNI 2007 samt koden 46.650, som Malmö använde för ett manuellt granskat tillägg. Det tillägget ingår inte automatiskt här. Kodlistan kan hämtas separat.</dd></div>
+                <div><dt>Varför blir detta inte samma resultat som i Malmörapporten?</dt><dd>Malmös modell använder företagsuppgifter, årsredovisningar och lokal granskning av verksamhet, bransch och adress. Flera juridiska former ingår och vissa mått uppskattas. Den här sidans jämförelse med Malmö använder SCB:s underlag för båda områdena. Rapportens Malmöbelopp eller schabloner används inte som lokala värden.</dd></div>
+                <div><dt>Hur ska områdena tolkas?</dt><dd>SCB:s statistiska enhet är juridisk enhet. Geografin följer SCB:s regionindelning för företag; den exakta adressprincipen är inte verifierad för denna bearbetning. Det är inte en inventering av samtliga arbetsställen eller arbetstillfällen på orten. Ett företag kan ha verksamhet på flera platser. En lokal verksamhetsinventering behöver därför en separat adress- och arbetsställegranskning.</dd></div>
+                <div><dt>Vad säger rörelsemarginalen?</dt><dd>Medianen visas direkt för en viss SNI-kod, område och år. Den kan inte summeras mellan branscher eller användas för att beräkna kultursektorns omsättning, vinst eller förädlingsvärde. Någon samlad median för de 16 delbranscherna beräknas inte.</dd></div>
+                <div><dt>Är all offentlig och ideell kultur med?</dt><dd>Nej. Kodramen omfattar exempelvis bibliotek, museer och kulturutbildning, men SCB-tabellens företagsformer begränsar vilka aktörer som fångas. Även Malmörapporten redovisar vissa offentligt ägda bolags uppgifter separat. En bred lokal kulturinventering behöver kompletteras med verksamhetsuppgifter från kommun, region och civilsamhälle.</dd></div>
+                <div><dt>Varför används SNI 2007?</dt><dd>Malmörapportens kodlista är framtagen i SNI 2007. Serien på denna sida håller sig till samma kodversion. Nyare data i SNI 2025 kräver en kontrollerad översättning mellan klassifikationerna och ska inte fogas ihop med den äldre serien utan granskning.</dd></div>
+              </dl>
+              <div class="source-box"><h3>Källor och bearbetning</h3><p><a id="source-table-link" href="https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__NV__NV0109__NV0109O/BNT04/">SCB: regionala branschnyckeltal enligt SNI 2007</a> · <a id="source-national-link" href="https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__NV__NV0109__NV0109O/BNTT01/">SCB: rikets branschnyckeltal</a> · <a href="https://www.scb.se/branschnyckeltal">SCB:s beskrivning av branschnyckeltalen</a></p><p><a id="source-report-link" href="https://kreativsektor.se/wp-content/uploads/2025/12/KKB-Malmo-stad-Kreativ-Sektor-20251210.pdf">Kreativ Sektor: Malmörapporten 2024</a> · <a id="source-workbook-link" href="https://kreativsektor.se/wp-content/uploads/2025/12/tabeller-till-KKB-Malmo-20251210.xlsx">Rapportens tabell- och SNI-bilaga</a> · <a href="https://kreativsektor.se/rapporter-och-statistik/">Kreativ Sektors rapportsida</a></p><p id="method-source-dates"></p><p>Bearbetning och presentation: Luleå-statistik. <a href="data/culture.json">Företagsvärden och källmetadata (JSON)</a> · <a href="data/culture_classification.json">Branschram och kodlista (JSON)</a> · <a href="data/culture_validation.json">Valideringsrapport (JSON)</a>.</p></div>
+            </div>
+          </details>
+        </section>
+      </div>
+      <noscript><p class="error-panel">Sidan behöver JavaScript för urval och diagram. <a href="data/culture.json">Hämta företagsvärdena som JSON</a> eller öppna <a href="data/culture_classification.json">branschramen och kodlistan</a>.</p></noscript>
+    </main>
+    <footer class="site-footer"><div class="shell"><span>Luleå-statistik · Näringsliv</span><a href="https://github.com/Lulea-statistik/naringsliv">Kod, data och dokumentation på GitHub <span aria-hidden="true">↗</span></a></div></footer>
+  </body>
+</html>
