@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#173b61">
+    <meta name="description" content="Metod och avgränsning för Luleås kulturstatistik 2026: gränsfall, ofördelade branschkoder, källor och hela företagsuttagets kodfördelning.">
+    <title>Metod för kulturstatistiken – Luleå näringsliv</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="stylesheet" href="assets/styles.css">
+    <link rel="stylesheet" href="assets/culture.css?v=20261215-method">
+    <script defer src="assets/culture_inventory.js?v=20261215-method"></script>
+  </head>
+  <body class="culture-page culture-method-page" data-inventory-page="method">
+    <a class="skip-link" href="#main-content">Hoppa till innehållet</a>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="index.html" aria-label="Luleå näringsliv, startsida">
+          <svg class="brand-mark" viewBox="0 0 36 36" aria-hidden="true"><rect x="3" y="20" width="7" height="13" rx="2"/><rect x="14" y="11" width="7" height="22" rx="2"/><rect x="25" y="3" width="7" height="30" rx="2"/></svg>
+          <span><strong>Luleå</strong><span class="brand-divider" aria-hidden="true">/</span>Näringsliv</span>
+        </a>
+        <nav class="header-nav section-nav" aria-label="Sidnavigation">
+          <a href="index.html">Kvinnor i företagsledningen</a>
+          <a href="overlevnad.html">Företagens överlevnad</a>
+          <a href="kultur.html">Kultur och kreativa branscher</a>
+          <a href="kultur-metod.html" aria-current="page">Om statistiken</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="shell">
+      <a class="method-return" href="kultur.html#inventering"><span aria-hidden="true">←</span> Till kulturstatistiken</a>
+      <section class="intro" aria-labelledby="page-title">
+        <div>
+          <p class="eyebrow">Kultur och kreativa branscher / Metod</p>
+          <h1 id="page-title">Metod och avgränsning</h1>
+          <p class="intro-text">Här redovisas gränsfall och koder som ännu inte kan avgränsas eller placeras entydigt. De ingår inte i 2026-statistikens företagsantal, branschdiagram eller CSV-exporter. Underlaget finns kvar här för granskning.</p>
+        </div>
+        <div class="source-stamp"><span class="source-dot" aria-hidden="true"></span><div><strong>SCB · Kreativ Sektor</strong><span>Källor, kodöversättning och urval</span></div></div>
+      </section>
+      <nav class="culture-jump-nav" aria-label="Metodsidans innehåll"><a href="#inventory-review">Undantagna koder</a><a href="#inventory-codes">Hela kodfördelningen</a><a href="#inventory-method">Källa och metod</a></nav>
+
+      <section id="inventering" class="inventory-section" aria-labelledby="inventory-title">
+        <div class="inventory-section-heading"><div><p class="eyebrow">Granskningsunderlag / SNI 2025</p><h2 id="inventory-title">Luleås företagsuttag</h2><p id="inventory-source-line" class="inventory-source-line">SCB-uttag tillhandahållet för denna inventering.</p></div><a class="button compact" href="kultur.html#inventering">Visa statistiken</a></div>
+        <div id="inventory-loading" class="loading-panel" role="status"><span class="spinner" aria-hidden="true"></span><p>Laddar källunderlag och undantagna koder…</p></div>
+        <section id="inventory-error" class="error-panel" role="alert" hidden><h3>Företagsuttaget kunde inte laddas</h3><p id="inventory-error-message"></p><button id="inventory-retry" class="button primary" type="button">Försök igen</button></section>
+        <div id="inventory-content" hidden>
+          <div class="kpi-grid inventory-kpis inventory-method-kpis">
+            <article class="kpi-card accent"><h3>Gränsfall och ofördelade</h3><div id="inventory-excluded-count" class="kpi-number">—</div><p id="inventory-excluded-detail"></p></article>
+            <article class="kpi-card inventory-review-kpi"><h3>Kräver avgränsningsbeslut</h3><div id="inventory-review-count" class="kpi-number">—</div><p id="inventory-review-detail"></p></article>
+            <article class="kpi-card"><h3>Kan höra till flera delbranscher</h3><div id="inventory-unallocated-count" class="kpi-number">—</div><p id="inventory-unallocated-detail"></p></article>
+            <article class="kpi-card"><h3>Kräver verksamhetsavgränsning</h3><div id="inventory-definition-count" class="kpi-number">—</div><p id="inventory-definition-detail"></p></article>
+          </div>
+          <p class="inventory-scope-note">Statistiksidan tar med företag som kan placeras entydigt i en delbransch efter nedanstående avgränsningar. Detta är ett urval utifrån branschkoder; företagens faktiska verksamheter har inte granskats var för sig.</p>
+
+          <section class="panel method-selection-panel" aria-labelledby="selection-rule-title">
+            <div class="panel-heading"><div><p class="section-index">Vad undantas från statistiken?</p><h3 id="selection-rule-title">Tre skäl till att en kod redovisas här</h3></div></div>
+            <div class="method-selection-notes">
+              <article><h4>Kodens omfattning behöver bedömas</h4><p>En ny SNI-kod kan ha kopplingar till både koder inom och utanför Malmörapportens historiska branschram. Kodnyckeln visar inte hur företagen fördelas mellan dem. Därför krävs ett avgränsningsbeslut eller ytterligare företagsuppgifter.</p></article>
+              <article><h4>Flera delbranscher är möjliga</h4><p>Vissa koder ligger inom den historiska branschramen men kan höra till flera delbranscher. Företagen fördelas inte med antagna andelar och ingår inte i statistikens totalsumma eller branschfördelning.</p></article>
+              <article id="inventory-definition"><h4>Översättning och tolkning behöver delas upp</h4><p>SNI 74.300 har en entydig kodkoppling till Litteratur, men Malmörapportens granskningsnot anger att verksamhetens delar behöver bedömas separat. Hela koden undantas därför från statistiken tills kulturverksamheten kan avgränsas. Källunderlagets ursprungliga kodklassning är bevarad.</p></article>
+            </div>
+          </section>
+
+          <section id="inventory-review" class="panel inventory-review-panel" aria-labelledby="inventory-review-title">
+            <div class="panel-heading"><div><p class="section-index">Ingår inte i statistiken</p><h3 id="inventory-review-title">Gränsfall och undantagna koder</h3><p id="inventory-review-description" class="panel-subtitle"></p></div><button id="inventory-review-csv" class="button compact" type="button">Undantagna koder som CSV</button></div>
+            <p class="inventory-review-explanation">Tabellen omfattar koder som kräver avgränsningsbeslut, koder som berör flera delbranscher och översättning/tolkning som kräver verksamhetsavgränsning. Angivna delbranscher är möjliga kopplingar. Företagsantalen fördelas inte mellan dem.</p>
+            <div class="inventory-review-controls">
+              <div class="field"><label for="inventory-review-search">Sök bland undantagna koder</label><input id="inventory-review-search" type="search" placeholder="SNI-kod, verksamhet eller delbransch" autocomplete="off"></div>
+              <div class="field"><label for="inventory-review-status">Typ av undantag</label><select id="inventory-review-status"><option value="all">Alla undantagna kandidater</option><option value="review">Kräver avgränsningsbeslut</option><option value="included_unallocated">Kan höra till flera delbranscher</option><option value="definition">Kräver verksamhetsavgränsning</option></select></div>
+            </div>
+            <p id="inventory-review-selection" class="table-description"></p>
+            <div class="table-scroll" tabindex="0" role="region" aria-label="Undantagna SNI-koder, rulla i sidled vid behov"><table class="inventory-code-table"><caption id="inventory-review-caption" class="sr-only"></caption><thead><tr><th scope="col">SNI 2025 och verksamhet</th><th scope="col">Företag</th><th scope="col">Andel av uttaget</th><th scope="col">Klassning och möjliga delbranscher</th><th scope="col">Varför ingår inte koden?</th></tr></thead><tbody id="inventory-review-body"></tbody></table></div>
+            <div class="table-footer"><p id="inventory-review-pagination" role="status" aria-live="polite"></p><div class="pagination"><button id="inventory-review-previous" class="button compact" type="button">Föregående</button><button id="inventory-review-next" class="button compact" type="button">Nästa</button></div></div>
+          </section>
+
+          <section class="inventory-reconciliation" aria-labelledby="inventory-reconciliation-title"><div><h3 id="inventory-reconciliation-title">Så fördelas hela företagsuttaget</h3><p id="inventory-reconciliation-description"></p></div><dl id="inventory-reconciliation-values"></dl><p id="inventory-unclassified-note"></p></section>
+
+          <section id="inventory-codes" class="panel inventory-audit-panel" aria-labelledby="inventory-codes-title">
+            <div class="panel-heading"><div><p class="section-index">Spårbarhet till källunderlaget</p><h3 id="inventory-codes-title">Samtliga koder i företagsuttaget</h3><p class="panel-subtitle">Här kan hela kodfördelningen granskas, även koder utanför statistikens urval. Källklassning och skäl till avgränsningen följer varje rad.</p></div></div>
+            <details id="inventory-code-details" class="inventory-code-details">
+              <summary>Öppna hela kodfördelningen</summary>
+              <div id="inventory-code-panel" tabindex="-1">
+                <div class="inventory-code-controls">
+                  <div class="field"><label for="inventory-code-search">Sök SNI-kod eller verksamhet</label><input id="inventory-code-search" type="search" placeholder="Exempel: arkitektur eller 71.110" autocomplete="off"></div>
+                  <div class="field"><label for="inventory-code-status">Klassning eller avgränsning</label><select id="inventory-code-status"><option value="all">Alla koder i uttaget</option><option value="within">Inom den historiska kodramen</option><option value="included">Entydig kodkoppling till en delbransch (källklassning)</option><option value="included_unallocated">Inom kodramen, ej branschfördelade</option><option value="review">Kräver avgränsningsbeslut</option><option value="definition">Kräver verksamhetsavgränsning</option><option value="outside">Övriga koder utanför kodramen</option><option value="unclassified">Saknar klassning</option></select></div>
+                  <button id="inventory-code-csv" class="button compact" type="button">Kodurval som CSV</button>
+                </div>
+                <p id="inventory-code-description" class="table-description"></p>
+                <div class="table-scroll" tabindex="0" role="region" aria-label="Hela företagsuttagets SNI-koder, rulla i sidled vid behov"><table class="inventory-code-table"><caption id="inventory-code-caption" class="sr-only"></caption><thead><tr><th scope="col">SNI 2025 och verksamhet</th><th scope="col">Företag</th><th scope="col">Andel av uttaget</th><th scope="col">Klassning och delbransch</th><th scope="col">Grund för klassning och avgränsning</th></tr></thead><tbody id="inventory-code-body"></tbody></table></div>
+                <div class="table-footer"><p id="inventory-code-pagination" role="status" aria-live="polite"></p><div class="pagination"><button id="inventory-code-previous" class="button compact" type="button">Föregående</button><button id="inventory-code-next" class="button compact" type="button">Nästa</button></div></div>
+              </div>
+            </details>
+          </section>
+
+          <section id="inventory-method" class="method-section inventory-method" aria-labelledby="inventory-method-title">
+            <details id="inventory-method-details" open>
+              <summary><span><span class="section-index">Källa &amp; metod / företagsuttaget</span><span id="inventory-method-title" class="method-title">Så är 2026-uttaget klassat</span></span><span class="details-plus" aria-hidden="true">+</span></summary>
+              <div class="method-body">
+                <p id="inventory-method-lead" class="method-lead"></p>
+                <dl class="method-grid">
+                  <div><dt>Vad räknas som ett företag?</dt><dd>Uppgiftslämnaren har bekräftat att varje rad avser ett unikt företag. Filen innehåller den första redovisade branschen i kolumnen Bransch 1. Det är inte verifierat i filen att den kolumnen uttryckligen avser huvudbransch. Antalen är företag i detta uttag, inte arbetsställen, anställda eller kulturutövare.</dd></div>
+                  <div><dt>Hur översätts den historiska kodramen?</dt><dd id="inventory-method-classification"></dd></div>
+                  <div><dt>Har företagen granskats enligt Malmömetoden?</dt><dd id="inventory-method-company-review"></dd></div>
+                  <div><dt>Hur är uttaget avgränsat?</dt><dd id="inventory-method-scope"></dd></div>
+                  <div><dt>Vad skiljer kodklassning från statistikens urval?</dt><dd>Källunderlaget bevarar den ursprungliga översättningen av branschkoderna. Statistiken använder ett snävare urval: företag som kan placeras entydigt i en delbransch, med översättning och tolkning undantagna tills verksamheten kan avgränsas. Granskningsfall och ej branschfördelade koder visas enbart på denna metodsida.</dd></div>
+                  <div><dt>Vad händer när en kod berör flera branscher?</dt><dd>Koder som bara har kopplingar inom den historiska kodramen kan ändå beröra flera delbranscher. De behålls i källunderlaget men ingår inte i statistikens totalsumma eller branschdiagram. Koder som också har kopplingar utanför kodramen kräver avgränsningsbeslut. Några procentvikter finns inte i den använda nyckeln och inga antagna fördelningar görs.</dd></div>
+                  <div><dt>Vad betyder andelen?</dt><dd id="inventory-method-denominator"></dd></div>
+                  <div><dt>Vad behöver fortfarande granskas?</dt><dd>Kodklassningen prövar inte varje företags faktiska verksamhet. Sekundära branscher, kulturverksamhet i bredare organisationsenheter och lokala arbetsställen kan behöva granskas separat. Uppgifter om juridisk form, ägande, omsättning och anställda kan inte härledas ur den redovisade branschkoden. Urvalet är ingen fullständig total för kultursektorn.</dd></div>
+                  <div><dt>Kan uttaget jämföras med branschnyckeltalen?</dt><dd>Uttaget och branschnyckeltalen på statistiksidan har olika urval, tidpunkter och SNI-versioner. Företagsantalen förs därför inte ihop i en tidsserie och används inte för att beräkna tillväxt mellan 2024 och 2026. Områdes- och årsväljarna gäller enbart branschnyckeltalen.</dd></div>
+                </dl>
+                <div class="source-box">
+                  <h3>Källa och spårbarhet</h3><p id="inventory-source-description"></p>
+                  <p><a id="inventory-classification-link" href="data/culture_inventory_2026.json">SCB:s nyckel mellan SNI 2007 och SNI 2025</a> · <a href="data/culture_inventory_2026.json">Aggregerade företagsantal och klassning (JSON)</a> · <a href="data/culture_classification.json">Malmörapportens 93 baskoder (JSON)</a> · <a href="data/culture_inventory_validation.json">Valideringsrapport (JSON)</a></p>
+                  <p><a href="https://kreativsektor.se/wp-content/uploads/2025/12/KKB-Malmo-stad-Kreativ-Sektor-20251210.pdf">Kreativ Sektor: Malmörapporten</a> · <a href="https://kreativsektor.se/wp-content/uploads/2025/12/tabeller-till-KKB-Malmo-20251210.xlsx">Rapportens tabell- och SNI-bilaga</a></p>
+                  <p id="inventory-provenance"></p><button id="inventory-all-csv" class="button compact" type="button">Hämta hela kodfördelningen som CSV</button>
+                </div>
+              </div>
+            </details>
+          </section>
+          <p id="inventory-message" class="selection-message" role="status" aria-live="polite"></p>
+          <p class="inventory-method-bridge"><a href="kultur.html#inventering">Tillbaka till kulturstatistiken</a> · <a href="kultur.html#metod">Metod för de äldre branschnyckeltalen</a></p>
+        </div>
+      </section>
+      <noscript><p class="error-panel">Sökning och tabeller behöver JavaScript. Hämta <a href="data/culture_inventory_2026.json">hela kodfördelningen med källklassning</a> eller <a href="data/culture_inventory_validation.json">valideringsrapporten</a> som JSON. Källunderlaget innehåller också de koder som undantagits från statistiken.</p></noscript>
+    </main>
+    <footer class="site-footer"><div class="shell"><span>Luleå-statistik · Näringsliv</span><a href="https://github.com/Lulea-statistik/naringsliv">Kod, data och dokumentation på GitHub <span aria-hidden="true">↗</span></a></div></footer>
+  </body>
+</html>

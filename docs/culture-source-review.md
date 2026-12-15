@@ -55,8 +55,34 @@ De 93 baskoderna når 95 nya koder. Av dessa har 63 koder ursprung enbart inom e
 
 **803 är därför antalet företag inom den strikt översatta kodramen.** Det är inte en fullständig företagsinventering, ett skattat totalantal eller ett bevisat minimiantal enligt Malmömetodens företagsgranskning. Exempelvis kräver 74300 fortfarande granskning av översättning kontra tolkning, och spelutvecklare utanför de valda koderna kan saknas.
 
-Att en kod kräver avgränsningsbeslut innebär inte att den är icke-kulturell. De nya klädhandelskoderna 47711 och 47712 omfattar sammanlagt 55 företag i uttaget, men har också ursprung från gamla generella handelsformer. Konsthandel och gallerier, 47692, omfattar sex företag med samma typ av avgränsningsfråga. De redovisas synligt i granskningsgruppen. Bildkonstnärligt skapande tillhör däremot rapportens grupp Litterärt och konstnärligt skapande, inte gruppen Konsthandel/galleriverksamhet.
+Att en kod kräver avgränsningsbeslut innebär inte att den är icke-kulturell. De nya klädhandelskoderna 47711 och 47712 omfattar sammanlagt 55 företag i uttaget, men har också ursprung från gamla generella handelsformer. Konsthandel och gallerier, 47692, omfattar sex företag med samma typ av avgränsningsfråga. De redovisas i granskningsgruppen på den separata metodsidan. Bildkonstnärligt skapande tillhör däremot rapportens grupp Litterärt och konstnärligt skapande, inte gruppen Konsthandel/galleriverksamhet.
 
 De 13 ofördelade företagen finns i 18122 (12 företag; Foto/Litteratur) och 13300 (ett företag; Litteratur/Mode). De räknas en gång inom kodramen och fördelas inte med schabloner. Även 27 företag med okänd bransch ligger kvar i nämnaren 10 550.
 
 En oberoende beräkning från originalfilen och båda Excelnycklarna har bekräftat samtliga kategorisummor och antal per delbransch. Den nya ögonblicksbilden kopplas inte till tidsserien för branschnyckeltal: olika populationer och klassifikationer får inte tolkas som företagens tillväxt.
+
+### Statistikvisning och separat metodsida
+
+Användaren har begärt att gränsfall och företag som behöver granskas flyttas till en metodsida, medan statistiksidan visar ett avgränsat urval. Därför använder 2026-delen på `kultur.html` endast entydigt branschfördelade kodrader, med ett uttryckligt undantag för **74300 – Översättning och tolkning**. Den ursprungliga kodklassningen i datapaketet behålls för spårbarhet.
+
+74300 har en entydig kodövergång, men en konkret kvarvarande verksamhetsavgränsning: översättning och tolkning behöver granskas var för sig enligt den befintliga källnoten. Uttagets **11 företag** i den koden kan inte delas upp med tillgängliga uppgifter. De visas därför på `kultur-metod.html` och räknas inte i huvudstatistiken. Detta är ett försiktigt urval i avvaktan på granskning, inte ett påstående att alla elva företag är icke-kulturella.
+
+| Avgränsning | Företag | Betydelse |
+| --- | ---: | --- |
+| Inom den historiska kodramen | 803 | Alla ursprungskoder finns i de 93 baskoderna. |
+| Entydigt branschfördelade enligt kodnyckeln | 790 | De 13 företagen i branschöverskridande koder har lyfts ur. |
+| Visade på statistiksidan | 779 | Ytterligare 11 företag i översättning/tolkning har undantagits. |
+
+De **779 visade företagen** finns i **45 observerade kodgrupper** och fördelas på de 16 delbranscherna. Litteratur blir 15 företag, mot 26 i den ofiltrerade branschklassningen. Andelen är 779/10 550 = **7,38 procent**, visat som **7,4 procent**. Nämnaren omfattar fortsatt hela uttaget, även okänd bransch och undantagna fall. Det är ingen uppskattning av hela kultursektorns storlek eller andel.
+
+På metodsidan redovisas **152 undantagna företag i 28 kodgrupper**, med sökning, förklaringar och export:
+
+- 128 företag i 25 koder med både ursprung inom och utanför den historiska kodramen.
+- 13 företag i två koder inom kodramen men över flera delbranscher.
+- 11 företag i en kod för översättning/tolkning, där den faktiska verksamheten behöver avgränsas.
+
+Samtliga grupper är disjunkta. Den fullständiga avstämningen är **779 visade + 152 undantagna + 9 592 övriga + 27 okända = 10 550 företag**. De 152 är inte alla företag utanför statistiken; de är de kulturanknutna kodgrupper som särredovisas för granskning eller placering. Hela kodfördelningen och den ursprungliga klassningen finns också på metodsidan.
+
+Kontrollen av samtliga befintliga `companyReviewNotes` visar tre typer av noter på de branschfördelade raderna. Endast översättning/tolkning kräver den ovan beskrivna verksamhetsuppdelningen. Noten för 58210 (13 företag) handlar om spelutvecklare utanför kodurvalet och motiverar inte att dataspelsutgivarna utesluts. Noterna för 90110, 90120, 90130, 90200, 90310 och 90390 (sammanlagt 340 företag) gäller överlapp mellan kulturuttryck och dubbelräkning; uttaget räknar redan varje företag en gång efter redovisad bransch. Dessa koder behålls. Kvarvarande noter redovisas på metodsidan utan att beteckna varje företag som manuellt granskat.
+
+Det historiska BNT-underlaget 2015–2024 påverkas inte av det nya visningsurvalet för 2026. Företagsantal eller avgränsningar mellan dessa underlag ska inte jämföras som tillväxt.
